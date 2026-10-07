@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sakshi Bhagat | Software Development Engineer (SDE)</title>
-    <meta name="description" content="Portfolio of Sakshi Bhagat - SDE specializing in React.js, React Native, Node.js, Python, and Agentic AI Applications.">
+    <title>Sakshi Bhagat | Full Stack Developer & SDE</title>
+    <meta name="description" content="Portfolio of Sakshi Bhagat - Full Stack Developer & SDE specializing in React.js, React Native, Node.js, Express.js, PostgreSQL, and Python.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,7 @@
       const portfolioData = {
         personalInfo: {
           name: "Sakshi Bhagat",
-          role: "Software Development Engineer (SDE)",
+          role: "Full Stack Developer / SDE",
           company: "Onesmarter Inc.",
           companyRole: "Jr. Programmer",
           location: "Pune District, Maharashtra, India (Remote OH, USA)",
@@ -96,13 +96,13 @@
           phone: "+91 7823050260",
           linkedin: "https://www.linkedin.com/in/sakshi-bhagat-a6753a261/",
           github: "https://github.com/sakshib03",
-          status: "Open to Work / SDE @ Onesmarter Inc",
-          summary: "Software Developer with 1+ year of experience specializing in React Native, React.js, and JavaScript. Experienced in building AI-powered mobile and web applications with strong expertise in UI development, API integration, state management, and performance optimization."
+          status: "Open to Work / Full Stack Developer @ Onesmarter Inc",
+          summary: "Full Stack Developer & Software Engineer with 1+ year of experience specializing in React Native, React.js, Node.js, Express.js, PostgreSQL, and JavaScript, with Python as secondary backend technology. Experienced in building multi-store quick-commerce platforms, AI-powered mobile & web apps, and RESTful microservices with strong skills in UI development, API design, state management, and performance optimization."
         },
         stats: [
           { label: "Experience", value: "1+ Year", icon: "fa-briefcase" },
+          { label: "Full Stack & Mobile", value: "Node + React", icon: "fa-layer-group" },
           { label: "B.E. Academic CGPA", value: "9.05 / 10", icon: "fa-graduation-cap" },
-          { label: "AI Apps Shipped", value: "3 Major", icon: "fa-robot" },
           { label: "Scholarship", value: "Lila Poonawalla", icon: "fa-award" }
         ],
         experience: [
@@ -113,11 +113,11 @@
             location: "Ohio, United States (Remote)",
             period: "Jun 2025 - Present",
             type: "Full-time",
-            skills: ["React.js", "React Native", "Python", "Tailwind CSS", "MSSQL", "Encryption / Decryption"],
+            skills: ["React.js", "React Native", "Node.js", "Express.js", "PostgreSQL", "Python", "Tailwind CSS", "MSSQL", "Encryption / Decryption"],
             bullets: [
-              "Worked on React.js, React Native, and Python backend, including file encryption/decryption processes.",
-              "Architecting scalable frontend and mobile applications integrated with Python microservices.",
-              "Collaborated with remote US engineering teams to optimize application state management and API latency."
+              "Worked on React.js, React Native, and Python backend microservices, including secure file encryption/decryption processes.",
+              "Developing scalable full-stack applications with Node.js, Express.js, and PostgreSQL for relational data management.",
+              "Collaborated with remote US engineering teams to optimize frontend state management, REST API architecture, and database query latency."
             ]
           },
           {
@@ -127,22 +127,38 @@
             location: "Ohio, United States (Remote)",
             period: "Dec 2024 - May 2025",
             type: "Full-time Internship",
-            skills: ["Batch Scripting", "Django REST Framework", "JavaScript", "Python", "MSSQL"],
+            skills: ["Batch Scripting", "Django REST Framework", "JavaScript", "Python", "MSSQL", "PostgreSQL"],
             bullets: [
-              "Built RESTful microservices using Django REST Framework for seamless web and mobile client communication.",
-              "Developed automated batch scripts and database utility routines for MSSQL server maintenance.",
+              "Built RESTful microservices using Django REST Framework and Node.js for seamless web and mobile client communication.",
+              "Developed automated batch scripts and database utility routines for server maintenance and database querying.",
               "Contributed to cross-platform mobile UI components using React Native and Tailwind design principles."
             ]
           }
         ],
         projects: [
           {
+            id: "quick-commerce",
+            title: "Quick-Commerce Application",
+            category: "Full Stack",
+            company: "Multi-Store Platform Project",
+            tech: ["React Native", "Node.js", "Express.js", "PostgreSQL", "REST API"],
+            badge: "Featured Full Stack Platform",
+            metrics: "Multi-Store RBAC & Order Fulfillment",
+            description: "Developing a multi-store quick-commerce platform that combines daily essentials shopping with role-based access for customers, store managers, staff, delivery partners and administrators.",
+            highlights: [
+              "Developing a multi-store quick-commerce platform combining daily essentials shopping with role-based access control (RBAC).",
+              "Enabling role-based access for customers, store managers, staff, delivery partners, and administrators.",
+              "Enabling store-specific inventory management, centralized oversight, and streamlined order-to-delivery operations.",
+              "Architecting RESTful APIs using Node.js & Express.js backed by PostgreSQL for high-concurrency relational data storage."
+            ]
+          },
+          {
             id: "learning-buddy",
             title: "Learning Buddy - Learning App for Kids",
-            category: "AI Apps",
+            category: "AI & Mobile",
             company: "Onesmarter Inc.",
             tech: ["React Native", "AI Chatbot", "Interactive Games & Quizzes", "Parent Dashboard", "Python Backend"],
-            badge: "Industry AI Project",
+            badge: "Industry Project",
             metrics: "60% Reduction in manual monitoring effort",
             description: "Developed an AI-powered kids learning app with age-appropriate chatbot, interactive games, and quizzes, combined with a parent dashboard built in React Native for real-time child progress tracking and reducing manual monitoring effort by 60%.",
             highlights: [
@@ -154,7 +170,7 @@
           {
             id: "one-ai",
             title: "One AI - DB Chatbot",
-            category: "AI Apps",
+            category: "AI & Database",
             company: "Onesmarter Inc.",
             tech: ["Ollama", "LangChain", "OpenAI APIs", "MSSQL Server", "Python"],
             badge: "Industry AI Project",
@@ -169,10 +185,10 @@
           {
             id: "medlife-ai",
             title: "Medlife.AI - AI-Driven Healthcare Chat Assistance",
-            category: "AI Apps",
+            category: "AI & Cross-Platform",
             company: "Onesmarter Inc.",
             tech: ["React Native", "React.js", "OpenAI APIs", "REST APIs", "Tailwind CSS"],
-            badge: "Industry AI Project",
+            badge: "Industry Healthcare Project",
             metrics: "50% Consultation workflow efficiency boost",
             description: "Created a cross-platform AI healthcare assistant using React Native, React.js, and OpenAI APIs, improving consultation workflow efficiency by 50%. Implemented optimized UI, secure API flows, and smooth mobile performance.",
             highlights: [
@@ -212,29 +228,35 @@
         ],
         skills: {
           programming: [
-            { name: "JavaScript (ES6+)", level: 92 },
-            { name: "Java", level: 88 },
-            { name: "Python", level: 85 },
-            { name: "SQL", level: 86 }
+            { name: "JavaScript (ES6+)", level: 94 },
+            { name: "SQL (PostgreSQL / MySQL / MSSQL)", level: 90 },
+            { name: "Python (Basic / Secondary)", level: 80 },
+            { name: "Java", level: 85 }
+          ],
+          backend: [
+            { name: "Node.js & Express.js (Primary)", level: 92 },
+            { name: "PostgreSQL (Primary DB)", level: 90 },
+            { name: "RESTful API Architecture", level: 94 },
+            { name: "Python Backend (Secondary)", level: 80 },
+            { name: "Django REST Framework", level: 78 }
           ],
           frameworks: [
-            { name: "React.js", level: 92 },
-            { name: "React Native", level: 90 },
-            { name: "Tailwind CSS", level: 94 },
-            { name: "Node.js", level: 82 },
-            { name: "Django / DRF", level: 80 },
-            { name: "LangChain", level: 84 },
-            { name: "ChakraUI", level: 85 }
+            { name: "React.js", level: 94 },
+            { name: "React Native", level: 92 },
+            { name: "Tailwind CSS", level: 95 },
+            { name: "ChakraUI", level: 85 },
+            { name: "LangChain & Ollama", level: 84 }
           ],
           tools: [
             { name: "GitHub & Version Control", level: 90 },
             { name: "Expo (React Native)", level: 88 },
-            { name: "Postman API Testing", level: 85 },
+            { name: "Postman API Testing", level: 88 },
             { name: "Vercel / Deployment", level: 88 },
             { name: "Figma UI Design", level: 78 },
-            { name: "Ollama / OpenAI APIs", level: 85 }
+            { name: "OpenAI & LLM APIs", level: 85 }
           ],
           databases: [
+            { name: "PostgreSQL (Primary)", level: 90 },
             { name: "MySQL", level: 85 },
             { name: "MSSQL Server", level: 84 }
           ],
@@ -292,7 +314,7 @@
             grade: "CGPA: 9.05 / 10",
             gradeBadge: "Distinction (9.05 CGPA)",
             highlights: [
-              "Specialized in Software Engineering, Database Systems, and Web Application Development.",
+              "Specialized in Full Stack Web Development, Relational Databases, and Mobile Systems.",
               "Awarded the Lila Poonawalla Foundation Scholarship (2022 - 2025) for academic performance."
             ]
           },
@@ -347,7 +369,7 @@
                   <span className="font-extrabold text-xl tracking-tight text-slate-900 dark:text-white group-hover:text-sky-500 transition-colors">
                     Sakshi<span className="text-sky-500">.Bhagat</span>
                   </span>
-                  <span className="text-[10px] uppercase font-mono tracking-widest text-slate-500 dark:text-slate-400">SDE @ Onesmarter</span>
+                  <span className="text-[10px] uppercase font-mono tracking-widest text-slate-500 dark:text-slate-400">Full Stack Dev @ Onesmarter</span>
                 </div>
               </a>
 
@@ -405,16 +427,16 @@
                   </div>
 
                   <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight mb-6">
-                    Building Next-Gen <span className="gradient-text">AI-Powered</span> Mobile & Web Applications
+                    Building Scalable <span className="gradient-text">Full Stack</span> Web, Mobile & AI Applications
                   </h1>
 
                   <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mb-8 leading-relaxed font-medium">
-                    Software Development Engineer with hands-on expertise building enterprise AI chatbots, cross-platform mobile apps, and scalable web solutions using <strong className="text-sky-600 dark:text-sky-400">React.js</strong>, <strong className="text-sky-600 dark:text-sky-400">React Native</strong>, <strong className="text-sky-600 dark:text-sky-400">Node.js</strong>, and <strong className="text-sky-600 dark:text-sky-400">Python</strong>.
+                    Full Stack Developer & Software Engineer with hands-on expertise building quick-commerce platforms, cross-platform mobile apps, and enterprise AI solutions using <strong className="text-sky-600 dark:text-sky-400">Node.js</strong>, <strong className="text-sky-600 dark:text-sky-400">Express.js</strong>, <strong className="text-sky-600 dark:text-sky-400">PostgreSQL</strong>, <strong className="text-sky-600 dark:text-sky-400">React.js</strong>, and <strong className="text-sky-600 dark:text-sky-400">React Native</strong> (with <strong className="text-indigo-600 dark:text-indigo-400">Python</strong> as secondary backend).
                   </p>
 
                   <div className="flex flex-wrap items-center gap-4 mb-10 w-full sm:w-auto">
                     <a href="#projects" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 rounded-xl shadow-xl shadow-sky-500/20 transition-all">
-                      <i className="fa-solid fa-rocket"></i> Explore AI Projects
+                      <i className="fa-solid fa-rocket"></i> Explore Projects
                     </a>
                     <a href="#contact" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-slate-700 dark:text-slate-200 bg-slate-200/80 dark:bg-slate-800/80 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-white/10 rounded-xl transition-all">
                       <i className="fa-regular fa-paper-plane"></i> Get In Touch
@@ -440,16 +462,17 @@
                         <span className="w-3 h-3 rounded-full bg-amber-500"></span>
                         <span className="w-3 h-3 rounded-full bg-emerald-500"></span>
                       </div>
-                      <span className="font-mono text-xs text-slate-500 dark:text-slate-400">Sakshi.developer.js</span>
+                      <span className="font-mono text-xs text-slate-500 dark:text-slate-400">Sakshi.fullstack.js</span>
                     </div>
 
                     <div className="font-mono text-xs sm:text-sm leading-relaxed text-slate-800 dark:text-slate-300">
-                      <p className="text-pink-600 dark:text-pink-400"><span className="text-sky-600 dark:text-sky-400">const</span> engineer = &#123;</p>
+                      <p className="text-pink-600 dark:text-pink-400"><span className="text-sky-600 dark:text-sky-400">const</span> developer = &#123;</p>
                       <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">name</span>: <span className="text-emerald-600 dark:text-emerald-400">"Sakshi Bhagat"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">role</span>: <span className="text-emerald-600 dark:text-emerald-400">"SDE @ Onesmarter Inc"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">coreTech</span>: [<span className="text-emerald-600 dark:text-emerald-400">"React.js", "React Native", "Python", "LangChain"</span>],</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">academicExcellence</span>: <span className="text-amber-600 dark:text-amber-400">"9.05 CGPA"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">certification</span>: <span className="text-amber-600 dark:text-amber-400">"Oracle Agentic AI Certified"</span></p>
+                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">title</span>: <span className="text-emerald-600 dark:text-emerald-400">"Full Stack Dev / SDE"</span>,</p>
+                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">primaryBackend</span>: [<span className="text-emerald-600 dark:text-emerald-400">"Node.js", "Express.js", "PostgreSQL"</span>],</p>
+                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">secondaryBackend</span>: <span className="text-emerald-600 dark:text-emerald-400">"Python (Basic)"</span>,</p>
+                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">frontend</span>: [<span className="text-emerald-600 dark:text-emerald-400">"React.js", "React Native", "Tailwind"</span>],</p>
+                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">academicExcellence</span>: <span className="text-amber-600 dark:text-amber-400">"9.05 CGPA"</span></p>
                       <p className="text-pink-600 dark:text-pink-400">&#125;;</p>
                     </div>
                   </div>
@@ -489,12 +512,12 @@
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 <div className="lg:col-span-7 glass-card p-8 rounded-2xl">
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">Passionate Software Developer Specializing in AI & Full-Stack Apps</h3>
+                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">Full Stack Developer Specializing in Node.js, Express, PostgreSQL & React</h3>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
-                    I am a <strong className="text-slate-900 dark:text-white">Software Development Engineer</strong> at <strong className="text-slate-900 dark:text-white">Onesmarter Inc.</strong> with hands-on experience building scalable, user-friendly mobile and web applications. My tech stack centers around <strong className="text-sky-600 dark:text-sky-400">React.js, React Native, Node.js, JavaScript, Python</strong>, and database systems.
+                    I am a <strong className="text-slate-900 dark:text-white">Full Stack Developer & Software Development Engineer</strong> at <strong className="text-slate-900 dark:text-white">Onesmarter Inc.</strong> with hands-on experience building scalable web and mobile platforms. My primary backend stack comprises <strong className="text-sky-600 dark:text-sky-400">Node.js, Express.js, and PostgreSQL</strong>, complemented by basic <strong className="text-indigo-600 dark:text-indigo-400">Python</strong> for secondary backend services.
                   </p>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                    During my time at Onesmarter Inc., I have spearheaded AI projects like <strong className="text-sky-600 dark:text-sky-400">MedLife.AI</strong> (Healthcare Assistant), <strong className="text-sky-600 dark:text-sky-400">KidsBot / Learning Buddy</strong> (Kids AI App), and <strong className="text-sky-600 dark:text-sky-400">One AI</strong> (MSSQL Natural Language DB Chatbot using Ollama & LangChain).
+                    On the frontend, I specialize in <strong className="text-sky-600 dark:text-sky-400">React.js, React Native, and Tailwind CSS</strong>. I have built multi-store quick-commerce applications with role-based access control, AI-driven healthcare assistants (<strong className="text-sky-600 dark:text-sky-400">MedLife.AI</strong>), kids interactive apps (<strong className="text-sky-600 dark:text-sky-400">Learning Buddy</strong>), and database AI chatbots (<strong className="text-sky-600 dark:text-sky-400">One AI</strong>).
                   </p>
                 </div>
 
@@ -502,16 +525,20 @@
                   <h3 className="text-xl font-bold text-slate-900 dark:text-white pb-4 mb-6 border-b border-slate-200 dark:border-white/10">Quick Highlights</h3>
                   <ul className="space-y-4 text-sm">
                     <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
+                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">PRIMARY BACKEND</span>
+                      <span className="font-bold text-slate-800 dark:text-white">Node.js, Express.js, PostgreSQL</span>
+                    </li>
+                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
+                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">SECONDARY BACKEND</span>
+                      <span className="font-bold text-slate-800 dark:text-white">Python (Basic)</span>
+                    </li>
+                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
+                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">FRONTEND & MOBILE</span>
+                      <span className="font-bold text-slate-800 dark:text-white">React.js, React Native, Tailwind</span>
+                    </li>
+                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
                       <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">CURRENT POSITION</span>
                       <span className="font-bold text-slate-800 dark:text-white">Jr. Programmer @ Onesmarter Inc. (Remote USA)</span>
-                    </li>
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">ACADEMICS</span>
-                      <span className="font-bold text-slate-800 dark:text-white">B.E. Computer Engineering (9.05 CGPA)</span>
-                    </li>
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">CERTIFICATION</span>
-                      <span className="font-bold text-slate-800 dark:text-white">Oracle Agentic AI Certified Foundations Associate</span>
                     </li>
                     <li className="flex flex-col gap-1">
                       <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">LOCATION</span>
@@ -592,7 +619,7 @@
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="text-center max-w-3xl mx-auto mb-12">
                 <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Featured Work</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Engineering & AI Projects</h2>
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Full Stack & AI Projects</h2>
                 <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
               </div>
 
@@ -611,6 +638,11 @@
                           <i className="fa-solid fa-chart-line mr-2"></i>{proj.metrics}
                         </div>
                       )}
+                      <div className="flex flex-wrap gap-1.5 mb-4">
+                        {proj.tech.map((t, idx) => (
+                          <span key={idx} className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-semibold">{t}</span>
+                        ))}
+                      </div>
                     </div>
                     <button onClick={() => onOpenProjectModal(proj)} className="w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-sky-700 dark:text-sky-400 hover:text-sky-800 dark:hover:text-white border border-slate-200 dark:border-white/10 text-xs font-bold uppercase">
                       View Project Details
@@ -636,11 +668,14 @@
                 <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {/* Primary Backend Skills */}
                 <div className="glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3">Programming Languages</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
+                    <i className="fa-solid fa-server text-sky-500"></i> Backend Engineering
+                  </h3>
                   <div className="space-y-4">
-                    {skills.programming.map((item, idx) => (
+                    {skills.backend.map((item, idx) => (
                       <div key={idx}>
                         <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
                           <span>{item.name}</span>
@@ -654,10 +689,33 @@
                   </div>
                 </div>
 
+                {/* Frontend & Mobile */}
                 <div className="glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3">Libraries & Frameworks</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
+                    <i className="fa-solid fa-[#0284c7] fa-mobile-screen-button text-sky-500"></i> Frontend & Mobile
+                  </h3>
                   <div className="space-y-4">
-                    {skills.frameworks.slice(0, 5).map((item, idx) => (
+                    {skills.frameworks.map((item, idx) => (
+                      <div key={idx}>
+                        <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
+                          <span>{item.name}</span>
+                          <span className="text-sky-600 dark:text-sky-400 font-mono text-xs">{item.level}%</span>
+                        </div>
+                        <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                          <div className="h-full bg-gradient-to-r from-sky-500 to-indigo-600 rounded-full" style={{ width: `${item.level}%` }}></div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Databases & Languages */}
+                <div className="glass-card p-8 rounded-2xl">
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
+                    <i className="fa-solid fa-database text-sky-500"></i> Databases & Languages
+                  </h3>
+                  <div className="space-y-4">
+                    {skills.programming.map((item, idx) => (
                       <div key={idx}>
                         <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
                           <span>{item.name}</span>
@@ -816,7 +874,7 @@
                 {/* Header */}
                 <div className="text-center pb-3 border-b-2 border-slate-900 mb-4">
                   <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">{personalInfo.name.toUpperCase()}</h1>
-                  <div className="text-xs font-bold text-sky-700 uppercase tracking-widest my-1">{personalInfo.role}</div>
+                  <div className="text-xs font-bold text-sky-700 uppercase tracking-widest my-1">FULL STACK DEVELOPER / SOFTWARE DEVELOPMENT ENGINEER</div>
                   <div className="text-[11px] text-slate-600 flex flex-wrap justify-center gap-2">
                     <span>{personalInfo.email}</span> | 
                     <span>{personalInfo.phone}</span> | 
@@ -867,10 +925,11 @@
                 <div className="mb-4">
                   <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Technical Skills</h2>
                   <div className="space-y-0.5 text-slate-700">
-                    <p><strong>Programming Languages:</strong> Java, JavaScript, Python, SQL</p>
-                    <p><strong>Libraries / Frameworks:</strong> React.js, React Native, Tailwind CSS, Node.js, Django, LangChain, ChakraUI</p>
+                    <p><strong>Primary Backend:</strong> Node.js, Express.js, PostgreSQL, RESTful APIs</p>
+                    <p><strong>Secondary Backend:</strong> Python (Basic), Django REST Framework</p>
+                    <p><strong>Frontend & Mobile:</strong> React.js, React Native, Tailwind CSS, JavaScript (ES6+), ChakraUI</p>
                     <p><strong>Tools & Platforms:</strong> GitHub, Postman, Vercel, Figma, Expo, Ollama, OpenAI APIs</p>
-                    <p><strong>Databases:</strong> MySQL, MSSQL Server</p>
+                    <p><strong>Databases:</strong> PostgreSQL, MySQL, MSSQL Server</p>
                     <p><strong>Soft Skills:</strong> Problem-Solving, Ownership, Quick Learning, Team Collaboration</p>
                   </div>
                 </div>
