@@ -10,10 +10,10 @@ export const portfolioData = {
     linkedin: "https://www.linkedin.com/in/sakshi-bhagat-a6753a261/",
     github: "https://github.com/sakshib03",
     status: "Open to Work / Full Stack Developer @ Onesmarter Inc",
-    summary: "Full Stack Developer & Software Engineer with 1+ year of experience specializing in React Native, React.js, Node.js, Express.js, PostgreSQL, and JavaScript, with Python as secondary backend technology. Experienced in building multi-store quick-commerce platforms, AI-powered mobile & web apps, and RESTful microservices with strong skills in UI development, API design, state management, and performance optimization."
+    summary: "Full Stack Developer & Software Development Engineer with 2+ years of experience specializing in React Native, React.js, Node.js, Express.js, PostgreSQL, JavaScript, and Python. Experienced in building multi-store quick-commerce platforms, AI-powered mobile & web apps, and RESTful microservices with strong skills in UI development, API design, state management, and performance optimization."
   },
   stats: [
-    { label: "Experience", value: "1+ Year", icon: "fa-briefcase" },
+    { label: "Experience", value: "2+ Year", icon: "fa-briefcase" },
     { label: "Full Stack & Mobile", value: "Node + React", icon: "fa-layer-group" },
     { label: "B.E. Academic CGPA", value: "9.05 / 10", icon: "fa-graduation-cap" },
     { label: "Scholarship", value: "Lila Poonawalla", icon: "fa-award" }
@@ -38,7 +38,7 @@ export const portfolioData = {
       title: "Jr. Programmer Trainee",
       company: "Onesmarter Inc.",
       location: "Ohio, United States (Remote)",
-      period: "Dec 2024 - May 2025",
+      period: "Nov 2024 - May 2025",
       type: "Full-time Internship",
       skills: ["Batch Scripting", "Django REST Framework", "JavaScript", "Python", "MSSQL", "PostgreSQL"],
       bullets: [
@@ -143,14 +143,14 @@ export const portfolioData = {
     programming: [
       { name: "JavaScript (ES6+)", level: 94 },
       { name: "SQL (PostgreSQL / MySQL / MSSQL)", level: 90 },
-      { name: "Python (Basic / Secondary)", level: 80 },
+      { name: "Python", level: 82 },
       { name: "Java", level: 85 }
     ],
     backend: [
-      { name: "Node.js & Express.js (Primary)", level: 92 },
-      { name: "PostgreSQL (Primary DB)", level: 90 },
+      { name: "Node.js & Express.js", level: 92 },
+      { name: "PostgreSQL", level: 90 },
       { name: "RESTful API Architecture", level: 94 },
-      { name: "Python Backend (Secondary)", level: 80 },
+      { name: "Python Backend Microservices", level: 82 },
       { name: "Django REST Framework", level: 78 }
     ],
     frameworks: [
@@ -169,7 +169,7 @@ export const portfolioData = {
       { name: "OpenAI & LLM APIs", level: 85 }
     ],
     databases: [
-      { name: "PostgreSQL (Primary)", level: 90 },
+      { name: "PostgreSQL", level: 90 },
       { name: "MySQL", level: 85 },
       { name: "MSSQL Server", level: 84 }
     ],

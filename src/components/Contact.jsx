@@ -3,145 +3,133 @@ import { portfolioData } from '../data/portfolioData';
 
 export default function Contact() {
   const { personalInfo } = portfolioData;
-  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
-  const [toastMessage, setToastMessage] = useState('');
+  const [sent, setSent] = useState(false);
+  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
 
   const handleSubmit = (e) => {
     e.preventDefault();
     if (formData.name && formData.email) {
-      setToastMessage(`Thank you, ${formData.name}! Your message has been received.`);
-      setFormData({ name: '', email: '', subject: '', message: '' });
-      setTimeout(() => setToastMessage(''), 5000);
+      setSent(true);
+      setFormData({ name: '', email: '', message: '' });
+      setTimeout(() => setSent(false), 5000);
     }
   };
 
   return (
-    <section id="contact" className="py-20 relative z-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="py-20 border-t border-slate-200 dark:border-slate-800">
+      <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
         
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2 block">Connect With Me</span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Get In Touch</h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
+        {/* Section Header */}
+        <div className="flex items-center gap-4">
+          <h2 className="text-xl font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+            Contact
+          </h2>
+          <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
           
-          {/* Left Info Cards */}
-          <div className="lg:col-span-5 glass-card p-8 rounded-2xl border border-white/10">
-            <h3 className="text-2xl font-bold text-white mb-4">Let's Discuss Opportunities</h3>
-            <p className="text-slate-300 text-sm leading-relaxed mb-8">
-              I am open to full-time Software Engineering roles, React / React Native development, and AI application projects. Reach out via email, phone, or LinkedIn!
-            </p>
+          {/* Left Column: Let's build together + Minimal Icon Only Buttons */}
+          <div className="md:col-span-5 flex flex-col gap-6 font-sans">
+            <div className="flex flex-col gap-3">
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white tracking-tight">
+                Let's build together
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Whether you need a full-stack quick-commerce application, a robust Node.js backend microservice, or an intuitive mobile app, feel free to drop a message or reach out across channels.
+              </p>
+            </div>
 
-            <div className="space-y-4">
-              <a href={`mailto:${personalInfo.email}`} className="flex items-center gap-4 p-4 rounded-xl bg-slate-900/60 border border-white/5 hover:border-sky-500/40 transition-all">
-                <div className="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-lg flex-shrink-0">
-                  <i className="fa-solid fa-envelope"></i>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase font-bold text-slate-400">Email Address</div>
-                  <div className="text-sm font-semibold text-white break-all">{personalInfo.email}</div>
-                </div>
+            {/* Clean Icon-Only Buttons Row */}
+            <div className="flex items-center gap-3 mt-1">
+              <a
+                href={personalInfo.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-sky-500 hover:border-sky-500 transition-colors flex items-center justify-center w-11 h-11"
+                title="GitHub"
+                aria-label="GitHub Profile"
+              >
+                <i className="fa-brands fa-github text-lg"></i>
               </a>
 
-              <a href={`tel:${personalInfo.phone}`} className="flex items-center gap-4 p-4 rounded-xl bg-slate-900/60 border border-white/5 hover:border-sky-500/40 transition-all">
-                <div className="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-lg flex-shrink-0">
-                  <i className="fa-solid fa-phone"></i>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase font-bold text-slate-400">Phone / Mobile</div>
-                  <div className="text-sm font-semibold text-white">{personalInfo.phone}</div>
-                </div>
+              <a
+                href={personalInfo.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-sky-500 hover:border-sky-500 transition-colors flex items-center justify-center w-11 h-11"
+                title="LinkedIn"
+                aria-label="LinkedIn Profile"
+              >
+                <i className="fa-brands fa-linkedin-in text-lg"></i>
               </a>
 
-              <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 p-4 rounded-xl bg-slate-900/60 border border-white/5 hover:border-sky-500/40 transition-all">
-                <div className="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-lg flex-shrink-0">
-                  <i className="fa-brands fa-linkedin-in"></i>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase font-bold text-slate-400">LinkedIn Profile</div>
-                  <div className="text-sm font-semibold text-white">linkedin.com/in/sakshi-bhagat-a6753a261</div>
-                </div>
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-sky-500 hover:border-sky-500 transition-colors flex items-center justify-center w-11 h-11"
+                title="Email"
+                aria-label="Email"
+              >
+                <i className="fa-solid fa-envelope text-lg"></i>
               </a>
 
-              <div className="flex items-center gap-4 p-4 rounded-xl bg-slate-900/60 border border-white/5">
-                <div className="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-lg flex-shrink-0">
-                  <i className="fa-solid fa-location-dot"></i>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase font-bold text-slate-400">Location</div>
-                  <div className="text-sm font-semibold text-white">Pune District, Maharashtra, India</div>
-                </div>
-              </div>
+              <a
+                href={`tel:${personalInfo.phone}`}
+                className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-sky-500 hover:border-sky-500 transition-colors flex items-center justify-center w-11 h-11"
+                title="Phone"
+                aria-label="Phone"
+              >
+                <i className="fa-solid fa-phone text-lg"></i>
+              </a>
             </div>
           </div>
 
-          {/* Right Contact Form */}
-          <div className="lg:col-span-7 glass-card p-8 rounded-2xl border border-white/10">
-            <h3 className="text-xl font-bold text-white mb-6">Send Me a Message</h3>
-
-            {toastMessage && (
-              <div className="mb-6 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-sm font-semibold flex items-center gap-3">
-                <i className="fa-solid fa-circle-check text-lg"></i>
-                <span>{toastMessage}</span>
-              </div>
-            )}
-
-            <form onSubmit={handleSubmit} className="space-y-5">
-              <div>
-                <label className="block text-xs font-bold uppercase text-slate-300 mb-2">Your Full Name *</label>
+          {/* Right Column: Clean Form */}
+          <div className="md:col-span-7 bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 rounded-lg p-6 shadow-sm">
+            <form onSubmit={handleSubmit} className="flex flex-col gap-4 font-sans text-xs">
+              {sent && (
+                <div className="p-3 bg-emerald-500/15 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 text-xs font-semibold rounded-md">
+                  Thank you! Your message has been sent successfully.
+                </div>
+              )}
+              <div className="flex flex-col gap-1.5">
+                <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Name</label>
                 <input
                   type="text"
                   required
-                  placeholder="John Doe"
+                  placeholder="Enter your name"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 text-sm"
+                  className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-sky-500 outline-none text-xs"
                 />
               </div>
-
-              <div>
-                <label className="block text-xs font-bold uppercase text-slate-300 mb-2">Your Email Address *</label>
+              <div className="flex flex-col gap-1.5">
+                <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Email</label>
                 <input
                   type="email"
                   required
-                  placeholder="john@example.com"
+                  placeholder="Enter your email address"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 text-sm"
+                  className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-sky-500 outline-none text-xs"
                 />
               </div>
-
-              <div>
-                <label className="block text-xs font-bold uppercase text-slate-300 mb-2">Subject</label>
-                <input
-                  type="text"
-                  placeholder="SDE Opportunity / Project Discussion"
-                  value={formData.subject}
-                  onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 text-sm"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold uppercase text-slate-300 mb-2">Message *</label>
+              <div className="flex flex-col gap-1.5">
+                <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Message</label>
                 <textarea
-                  rows="4"
                   required
-                  placeholder="Hi Sakshi, I viewed your portfolio and would love to connect..."
+                  rows="4"
+                  placeholder="Enter your message details"
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 text-sm resize-none"
+                  className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-sky-500 outline-none text-xs resize-none"
                 ></textarea>
               </div>
-
               <button
                 type="submit"
-                className="w-full py-4 text-sm font-bold uppercase tracking-wider text-white bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 rounded-xl shadow-lg shadow-sky-500/25 transition-all flex items-center justify-center gap-2"
+                className="w-full mt-2 py-3 rounded-lg bg-sky-500 text-white font-bold hover:bg-sky-600 transition-colors text-xs uppercase tracking-wider shadow-sm"
               >
-                <i className="fa-solid fa-paper-plane"></i> Send Message
+                Send Message
               </button>
             </form>
           </div>

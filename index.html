@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sakshi Bhagat | Full Stack Developer & SDE</title>
-    <meta name="description" content="Portfolio of Sakshi Bhagat - Full Stack Developer & SDE specializing in React.js, React Native, Node.js, Express.js, PostgreSQL, and Python.">
+    <meta name="description" content="Professional portfolio of Sakshi Bhagat. Full Stack Developer specializing in Node.js, Express.js, PostgreSQL, React Native, React.js, and AI systems.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Tailwind CSS CDN -->
@@ -19,13 +19,10 @@
         theme: {
           extend: {
             colors: {
-              brand: {
-                50: '#f0f9ff',
-                100: '#e0f2fe',
-                500: '#0ea5e9',
-                600: '#0284c7',
-                700: '#0369a1',
-                900: '#0c4a6e',
+              accent: {
+                DEFAULT: '#0284c7', // Sky-600
+                hover: '#0369a1',
+                light: '#38bdf8'
               }
             },
             fontFamily: {
@@ -43,35 +40,23 @@
     
     <style>
       html { scroll-behavior: smooth; }
-      body { transition: background-color 0.3s ease, color 0.3s ease; font-family: 'Plus Jakarta Sans', sans-serif; }
+      body { transition: background-color 0.2s ease, color 0.2s ease; font-family: 'Plus Jakarta Sans', sans-serif; }
       
-      .dark body { background-color: #0b0f19; color: #f1f5f9; }
+      /* Dark Theme */
+      .dark body { background-color: #090d16; color: #f3f4f6; }
+      .dark .nav-border { border-color: rgba(255, 255, 255, 0.08); }
+      .dark .card-custom { background-color: #111827; border-color: rgba(255, 255, 255, 0.08); }
+      .dark .card-custom:hover { border-color: #0284c7; }
+      .dark .section-border { border-color: rgba(255, 255, 255, 0.08); }
+      .dark .pill-badge { background-color: #1f2937; border-color: rgba(255, 255, 255, 0.1); color: #9ca3af; }
+
+      /* Light Theme */
       html:not(.dark) body { background-color: #f8fafc; color: #0f172a; }
-
-      .dark .glass-card {
-        background: rgba(19, 27, 46, 0.75);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
-      }
-      
-      html:not(.dark) .glass-card {
-        background: #ffffff;
-        border: 1px solid rgba(15, 23, 42, 0.1);
-        box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.01);
-      }
-
-      .gradient-text {
-        background: linear-gradient(135deg, #0284c7, #6366f1);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-      .dark .gradient-text {
-        background: linear-gradient(135deg, #38bdf8, #818cf8);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
+      html:not(.dark) .nav-border { border-color: #e2e8f0; }
+      html:not(.dark) .card-custom { background-color: #ffffff; border-color: #e2e8f0; box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05); }
+      html:not(.dark) .card-custom:hover { border-color: #0284c7; }
+      html:not(.dark) .section-border { border-color: #e2e8f0; }
+      html:not(.dark) .pill-badge { background-color: #f1f5f9; border-color: #e2e8f0; color: #475569; }
 
       @media print {
         body * { visibility: hidden; }
@@ -80,7 +65,7 @@
       }
     </style>
 </head>
-<body class="min-h-screen">
+<body class="min-h-screen antialiased selection:bg-sky-600 selection:text-white">
     <div id="root"></div>
 
     <script type="text/babel">
@@ -88,50 +73,44 @@
       const portfolioData = {
         personalInfo: {
           name: "Sakshi Bhagat",
-          role: "Full Stack Developer / SDE",
+          role: "Full Stack Developer & SDE",
           company: "Onesmarter Inc.",
-          companyRole: "Jr. Programmer",
-          location: "Pune District, Maharashtra, India (Remote OH, USA)",
+          location: "Pune, India (Remote OH, USA)",
           email: "sakshibhagat8390@gmail.com",
-          phone: "+91 7823050260",
           linkedin: "https://www.linkedin.com/in/sakshi-bhagat-a6753a261/",
           github: "https://github.com/sakshib03",
-          status: "Open to Work / Full Stack Developer @ Onesmarter Inc",
-          summary: "Full Stack Developer & Software Engineer with 1+ year of experience specializing in React Native, React.js, Node.js, Express.js, PostgreSQL, and JavaScript, with Python as secondary backend technology. Experienced in building multi-store quick-commerce platforms, AI-powered mobile & web apps, and RESTful microservices with strong skills in UI development, API design, state management, and performance optimization."
+          summary: "Full Stack Developer & Software Development Engineer with 2+ years of experience building scalable web and mobile applications using Node.js, Express.js, PostgreSQL, React Native, React.js, and Python. Experienced in designing multi-store quick-commerce architectures, role-based access control (RBAC), and AI-driven platforms with high performance."
         },
         stats: [
-          { label: "Experience", value: "1+ Year", icon: "fa-briefcase" },
-          { label: "Full Stack & Mobile", value: "Node + React", icon: "fa-layer-group" },
-          { label: "B.E. Academic CGPA", value: "9.05 / 10", icon: "fa-graduation-cap" },
-          { label: "Scholarship", value: "Lila Poonawalla", icon: "fa-award" }
+          { label: "EXPERIENCE", value: "2+ Years" },
+          { label: "CORE STACK", value: "Node.js • React Native • PostgreSQL" },
+          { label: "LANGUAGES", value: "JavaScript • Python • SQL" },
+          { label: "ACADEMICS", value: "9.05 CGPA (Distinction)" }
         ],
         experience: [
           {
             id: "onesmarter-jr",
-            title: "Jr. Programmer",
+            role: "Jr. Programmer",
             company: "Onesmarter Inc.",
             location: "Ohio, United States (Remote)",
             period: "Jun 2025 - Present",
-            type: "Full-time",
-            skills: ["React.js", "React Native", "Node.js", "Express.js", "PostgreSQL", "Python", "Tailwind CSS", "MSSQL", "Encryption / Decryption"],
-            bullets: [
-              "Worked on React.js, React Native, and Python backend microservices, including secure file encryption/decryption processes.",
-              "Developing scalable full-stack applications with Node.js, Express.js, and PostgreSQL for relational data management.",
-              "Collaborated with remote US engineering teams to optimize frontend state management, REST API architecture, and database query latency."
+            highlights: [
+              "Developing scalable full-stack applications with Node.js, Express.js, and PostgreSQL for relational business workflows.",
+              "Building cross-platform mobile interfaces in React Native and web dashboards in React.js.",
+              "Implemented secure end-to-end file encryption and decryption routines and optimized REST API performance.",
+              "Collaborating with remote US engineering teams to maintain code quality, state management, and continuous delivery."
             ]
           },
           {
             id: "onesmarter-trainee",
-            title: "Jr. Programmer Trainee",
+            role: "Jr. Programmer Trainee",
             company: "Onesmarter Inc.",
             location: "Ohio, United States (Remote)",
-            period: "Dec 2024 - May 2025",
-            type: "Full-time Internship",
-            skills: ["Batch Scripting", "Django REST Framework", "JavaScript", "Python", "MSSQL", "PostgreSQL"],
-            bullets: [
-              "Built RESTful microservices using Django REST Framework and Node.js for seamless web and mobile client communication.",
-              "Developed automated batch scripts and database utility routines for server maintenance and database querying.",
-              "Contributed to cross-platform mobile UI components using React Native and Tailwind design principles."
+            period: "Nov 2024 - May 2025",
+            highlights: [
+              "Engineered RESTful API microservices using Django REST Framework and Node.js for client communication.",
+              "Authored automated batch scripts and database maintenance routines for MSSQL and PostgreSQL databases.",
+              "Contributed to modular, reusable UI components using React Native, React.js, and Tailwind CSS."
             ]
           }
         ],
@@ -139,743 +118,821 @@
           {
             id: "quick-commerce",
             title: "Quick-Commerce Application",
-            category: "Full Stack",
-            company: "Multi-Store Platform Project",
-            tech: ["React Native", "Node.js", "Express.js", "PostgreSQL", "REST API"],
-            badge: "Featured Full Stack Platform",
-            metrics: "Multi-Store RBAC & Order Fulfillment",
-            description: "Developing a multi-store quick-commerce platform that combines daily essentials shopping with role-based access for customers, store managers, staff, delivery partners and administrators.",
-            highlights: [
-              "Developing a multi-store quick-commerce platform combining daily essentials shopping with role-based access control (RBAC).",
-              "Enabling role-based access for customers, store managers, staff, delivery partners, and administrators.",
-              "Enabling store-specific inventory management, centralized oversight, and streamlined order-to-delivery operations.",
-              "Architecting RESTful APIs using Node.js & Express.js backed by PostgreSQL for high-concurrency relational data storage."
-            ]
+            badge: "FEATURED PLATFORM",
+            desc: "A multi-store quick-commerce platform combining daily essentials shopping with granular role-based access for customers, store managers, staff, delivery partners, and administrators.",
+            challenge: "Enabling store-specific inventory management, centralized administrator oversight, and streamlined order-to-delivery operations.",
+            architecture: [
+              "React Native Client",
+              "Node.js & Express",
+              "PostgreSQL DB",
+              "REST APIs",
+              "RBAC Security"
+            ],
+            tech: ["React Native", "Node.js", "Express.js", "PostgreSQL", "REST API", "Tailwind CSS"]
           },
           {
             id: "learning-buddy",
-            title: "Learning Buddy - Learning App for Kids",
-            category: "AI & Mobile",
-            company: "Onesmarter Inc.",
-            tech: ["React Native", "AI Chatbot", "Interactive Games & Quizzes", "Parent Dashboard", "Python Backend"],
-            badge: "Industry Project",
-            metrics: "60% Reduction in manual monitoring effort",
-            description: "Developed an AI-powered kids learning app with age-appropriate chatbot, interactive games, and quizzes, combined with a parent dashboard built in React Native for real-time child progress tracking and reducing manual monitoring effort by 60%.",
-            highlights: [
-              "Developed an interactive age-adaptive chatbot interface for early childhood learning.",
-              "Built real-time child progress tracking dashboard in React Native for parents.",
-              "Reduced manual parent monitoring effort by 60% with automated learning analytics."
-            ]
+            title: "Learning Buddy — Kids Learning App",
+            badge: "PRODUCTION",
+            desc: "An AI-powered kids educational app with age-appropriate chatbot interaction, interactive games, quizzes, and real-time parent progress monitoring.",
+            challenge: "Engineered parent tracking dashboard in React Native, reducing manual child progress monitoring effort by 60%.",
+            architecture: [
+              "React Native UI",
+              "Python Backend",
+              "AI Chatbot",
+              "Parent Dashboard",
+              "Real-time Analytics"
+            ],
+            tech: ["React Native", "AI Chatbot", "Python", "Interactive UI", "State Management"]
           },
           {
             id: "one-ai",
-            title: "One AI - DB Chatbot",
-            category: "AI & Database",
-            company: "Onesmarter Inc.",
-            tech: ["Ollama", "LangChain", "OpenAI APIs", "MSSQL Server", "Python"],
-            badge: "Industry AI Project",
-            metrics: "80% Faster data lookup time",
-            description: "Developed an AI chatbot using Ollama, LangChain, and OpenAI, enabling real-time querying of MSSQL Server, reducing manual data lookup time by 80% and improving accuracy of responses.",
-            highlights: [
-              "Integrated Ollama & LangChain to parse complex business queries into SQL syntax.",
-              "Reduced manual database lookup time by 80% while improving response accuracy.",
-              "Implemented enterprise security layers around database query execution."
-            ]
+            title: "One AI — Database Natural Language Chatbot",
+            badge: "ENTERPRISE AI",
+            desc: "An intelligent database chatbot converting natural language questions into accurate, real-time database queries.",
+            challenge: "Integrated Ollama, LangChain, and OpenAI to query MSSQL Server, reducing manual data lookup time by 80%.",
+            architecture: [
+              "Natural Query",
+              "LangChain / Ollama",
+              "OpenAI APIs",
+              "MSSQL Server",
+              "Secure Execution"
+            ],
+            tech: ["Ollama", "LangChain", "OpenAI APIs", "MSSQL Server", "Python"]
           },
           {
             id: "medlife-ai",
-            title: "Medlife.AI - AI-Driven Healthcare Chat Assistance",
-            category: "AI & Cross-Platform",
-            company: "Onesmarter Inc.",
-            tech: ["React Native", "React.js", "OpenAI APIs", "REST APIs", "Tailwind CSS"],
-            badge: "Industry Healthcare Project",
-            metrics: "50% Consultation workflow efficiency boost",
-            description: "Created a cross-platform AI healthcare assistant using React Native, React.js, and OpenAI APIs, improving consultation workflow efficiency by 50%. Implemented optimized UI, secure API flows, and smooth mobile performance.",
-            highlights: [
-              "Built responsive web and mobile UIs using React.js and React Native.",
-              "Integrated OpenAI APIs for intelligent medical symptom analysis and triage guidance.",
-              "Improved healthcare provider consultation workflow efficiency by 50%."
-            ]
+            title: "Medlife.AI — Healthcare Chat Assistant",
+            badge: "HEALTHCARE",
+            desc: "A cross-platform AI healthcare assistant facilitating pre-consultation triage and patient health inquiry workflows.",
+            challenge: "Built responsive UIs in React Native and React.js with secure OpenAI API flows, boosting consultation efficiency by 50%.",
+            architecture: [
+              "React / React Native",
+              "OpenAI API",
+              "REST Gateway",
+              "Triage Engine",
+              "Secure Storage"
+            ],
+            tech: ["React Native", "React.js", "OpenAI APIs", "REST APIs", "Tailwind CSS"]
           },
           {
             id: "wedding-ninja",
-            title: "Wedding Ninjaa - Photography Service",
-            category: "Web Apps",
-            company: "Academic / Client Project",
-            tech: ["React.js", "Interactive Gallery UI", "Tailwind CSS", "Performance Optimization"],
-            badge: "Featured Web App",
-            metrics: "40% Page load speed improvement",
-            description: "Developed a responsive photography portfolio using React.js, improving page load speed by 40% and increasing visitor engagement. Designed an interactive gallery UI resulting in a smoother browsing experience for clients.",
-            highlights: [
-              "Improved page loading speed by 40% using lazy loading and asset optimizations.",
-              "Created custom interactive gallery masonry UI resulting in higher visitor retention."
-            ]
+            title: "Wedding Ninjaa — Photography Service",
+            badge: "CLIENT WEB APP",
+            desc: "A high-performance responsive photography portfolio with custom filtering galleries and client engagement forms.",
+            challenge: "Optimized page load speed by 40% using lazy loading and designed an interactive gallery UI for client previews.",
+            architecture: [
+              "React.js",
+              "Interactive Gallery",
+              "Lazy Loading",
+              "Tailwind CSS",
+              "Vercel Deployment"
+            ],
+            tech: ["React.js", "Interactive Gallery", "Tailwind CSS", "Performance Optimization"]
           },
           {
             id: "student-counseling",
-            title: "Student Counseling & Record Management System",
-            category: "Java Systems",
-            company: "Academic Project",
-            tech: ["Java", "Swing UI", "MySQL Database", "CRUD Architecture"],
-            badge: "Academic System",
-            metrics: "Streamlined Student Record Management",
-            description: "Developed a Java based Student Counseling and Record Management System to streamline student data handling, track counseling sessions, and enhance academic support services through efficient record management and intuitive UI.",
-            highlights: [
-              "Engineered intuitive desktop UI for academic counselors and faculty members.",
-              "Designed relational MySQL database schemas for secure record storage."
-            ]
+            title: "Student Counseling & Record System",
+            badge: "ACADEMIC SYSTEM",
+            desc: "A desktop database system streamlining student counseling session tracking, record maintenance, and academic evaluations.",
+            challenge: "Architected relational MySQL schemas and intuitive UI to simplify data handling for faculty and counselors.",
+            architecture: [
+              "Java Swing UI",
+              "Business Logic",
+              "MySQL Relational DB",
+              "CRUD Services"
+            ],
+            tech: ["Java", "Swing UI", "MySQL Database", "CRUD Architecture"]
           }
         ],
         skills: {
-          programming: [
-            { name: "JavaScript (ES6+)", level: 94 },
-            { name: "SQL (PostgreSQL / MySQL / MSSQL)", level: 90 },
-            { name: "Python (Basic / Secondary)", level: 80 },
-            { name: "Java", level: 85 }
-          ],
           backend: [
-            { name: "Node.js & Express.js (Primary)", level: 92 },
-            { name: "PostgreSQL (Primary DB)", level: 90 },
-            { name: "RESTful API Architecture", level: 94 },
-            { name: "Python Backend (Secondary)", level: 80 },
-            { name: "Django REST Framework", level: 78 }
+            { name: "Node.js", icon: "fa-brands fa-node-js text-emerald-500" },
+            { name: "Express.js", icon: "fa-solid fa-server text-sky-500" },
+            { name: "PostgreSQL", icon: "fa-solid fa-database text-blue-500" },
+            { name: "RESTful APIs", icon: "fa-solid fa-network-wired text-sky-400" },
+            { name: "Python", icon: "fa-brands fa-python text-amber-500" },
+            { name: "Django REST Framework", icon: "fa-solid fa-layer-group text-emerald-600" }
           ],
-          frameworks: [
-            { name: "React.js", level: 94 },
-            { name: "React Native", level: 92 },
-            { name: "Tailwind CSS", level: 95 },
-            { name: "ChakraUI", level: 85 },
-            { name: "LangChain & Ollama", level: 84 }
+          frontend: [
+            { name: "React.js", icon: "fa-brands fa-react text-sky-400" },
+            { name: "React Native", icon: "fa-solid fa-mobile-screen text-sky-500" },
+            { name: "JavaScript (ES6+)", icon: "fa-brands fa-js text-amber-400" },
+            { name: "Tailwind CSS", icon: "fa-solid fa-wind text-cyan-400" },
+            { name: "HTML5 & CSS3", icon: "fa-brands fa-html5 text-orange-500" },
+            { name: "ChakraUI", icon: "fa-solid fa-shapes text-teal-400" }
           ],
-          tools: [
-            { name: "GitHub & Version Control", level: 90 },
-            { name: "Expo (React Native)", level: 88 },
-            { name: "Postman API Testing", level: 88 },
-            { name: "Vercel / Deployment", level: 88 },
-            { name: "Figma UI Design", level: 78 },
-            { name: "OpenAI & LLM APIs", level: 85 }
+          toolsAndAI: [
+            { name: "LangChain & Ollama", icon: "fa-solid fa-brain text-purple-400" },
+            { name: "OpenAI APIs", icon: "fa-solid fa-robot text-emerald-400" },
+            { name: "Git & GitHub", icon: "fa-brands fa-github text-slate-400" },
+            { name: "Postman", icon: "fa-solid fa-paper-plane text-orange-400" },
+            { name: "Expo", icon: "fa-solid fa-cube text-slate-300" },
+            { name: "Vercel", icon: "fa-solid fa-cloud-arrow-up text-sky-400" }
           ],
           databases: [
-            { name: "PostgreSQL (Primary)", level: 90 },
-            { name: "MySQL", level: 85 },
-            { name: "MSSQL Server", level: 84 }
-          ],
-          softSkills: [
-            "Problem-Solving",
-            "Ownership & Responsibility",
-            "Quick Learning",
-            "Team Collaboration",
-            "Agile Workflow"
+            { name: "PostgreSQL", icon: "fa-solid fa-database text-blue-500" },
+            { name: "MySQL", icon: "fa-solid fa-database text-amber-500" },
+            { name: "MSSQL Server", icon: "fa-solid fa-server text-red-500" }
           ]
         },
-        certifications: [
-          {
-            title: "Oracle Agentic AI Certified Foundations Associate",
-            issuer: "Oracle",
-            date: "Issued Aug 2026",
-            skills: ["Agentic AI Development", "LLM Integration", "Autonomous Agents"],
-            icon: "fa-brain"
-          },
-          {
-            title: "SQL (Basic)",
-            issuer: "HackerRank",
-            date: "Issued Jul 2024",
-            credentialId: "79768338C292",
-            skills: ["SQL Database Queries"],
-            icon: "fa-database"
-          },
-          {
-            title: "Java (Basic)",
-            issuer: "HackerRank",
-            date: "Issued Jul 2024",
-            skills: ["Object-Oriented Java"],
-            icon: "fa-code"
-          },
-          {
-            title: "Data Structure and Algorithm using Java",
-            issuer: "NPTEL",
-            date: "Issued Nov 2023",
-            skills: ["Data Structures", "Algorithms", "Java"],
-            icon: "fa-sitemap"
-          },
-          {
-            title: "IEEE Professional Membership",
-            issuer: "IEEE",
-            date: "Issued Dec 2023",
-            skills: ["Technical Innovation"],
-            icon: "fa-microchip"
-          }
-        ],
         education: [
           {
-            degree: "Bachelor of Computer Engineering (B.E.)",
-            institution: "P. R. Pote Patil College of Engineering & Management, Amravati",
-            period: "Aug 2022 – Jul 2025",
-            grade: "CGPA: 9.05 / 10",
-            gradeBadge: "Distinction (9.05 CGPA)",
-            highlights: [
-              "Specialized in Full Stack Web Development, Relational Databases, and Mobile Systems.",
-              "Awarded the Lila Poonawalla Foundation Scholarship (2022 - 2025) for academic performance."
-            ]
+            title: "Bachelor of Computer Engineering (B.E.)",
+            inst: "P. R. Pote Patil College of Engineering & Management, Amravati",
+            period: "2022 - 2025",
+            score: "CGPA: 9.05 / 10",
+            badge: "Distinction • 9.05 CGPA",
+
           },
           {
-            degree: "Diploma in Computer Engineering",
-            institution: "Government Polytechnic, Khamgaon",
-            period: "Jul 2019 – Jul 2022",
-            grade: "Grade: A (84.00%)",
-            gradeBadge: "Grade: A (84%)",
-            highlights: [
-              "Core subjects: Programming in C/C++, Java, Data Structures, Database Systems.",
-              "Graduated with Grade A top performance."
-            ]
+            title: "Diploma in Computer Engineering",
+            inst: "Government Polytechnic, Khamgaon",
+            period: "2019 - 2022",
+            score: "Grade: A (84.00%)",
+            badge: "Grade: A • 84.00%",
           }
         ],
-        achievements: [
+        certifications: [
           {
-            title: "Lila Poonawalla Foundation Scholarship",
-            period: "2022 - 2025",
-            description: "Awarded the Lila Poonawalla Foundation Scholarship for academic excellence during B.E."
+            name: "Oracle Agentic AI Certified Foundations Associate",
+            issuer: "Oracle",
+            date: "Aug 2026"
           },
           {
-            title: "HackerRank 3-Star Rating",
-            period: "Active",
-            description: "3-star rating on HackerRank in Python and Java programming algorithms."
+            name: "SQL & Java (Basic)",
+            issuer: "HackerRank",
+            date: "Jul 2024"
+          },
+          {
+            name: "Data Structure and Algorithm using Java",
+            issuer: "NPTEL",
+            date: "Nov 2023"
           }
         ]
       };
 
-      // --- Component 1: Navbar ---
+      // --- Component 1: Clean Minimal Navbar (slim 56px) ---
       function Navbar({ darkMode, setDarkMode, onOpenResume }) {
-        const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
-
-        const navLinks = [
-          { name: "About", href: "#about" },
-          { name: "Experience", href: "#experience" },
-          { name: "Projects", href: "#projects" },
-          { name: "Skills", href: "#skills" },
-          { name: "Certifications", href: "#certifications" },
-          { name: "Education", href: "#education" },
-          { name: "Contact", href: "#contact" },
-        ];
-
         return (
-          <header className="fixed top-0 left-0 w-full z-50 bg-white/90 dark:bg-[#0b0f19]/90 backdrop-blur-md border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-              <a href="#hero" className="flex items-center gap-3 group">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform">
-                  <i className="fa-solid fa-code text-lg"></i>
-                </div>
-                <div className="flex flex-col">
-                  <span className="font-extrabold text-xl tracking-tight text-slate-900 dark:text-white group-hover:text-sky-500 transition-colors">
-                    Sakshi<span className="text-sky-500">.Bhagat</span>
-                  </span>
-                  <span className="text-[10px] uppercase font-mono tracking-widest text-slate-500 dark:text-slate-400">Full Stack Dev @ Onesmarter</span>
-                </div>
+          <header className="sticky top-0 z-40 w-full border-b nav-border bg-white/90 dark:bg-[#090d16]/90 backdrop-blur-md transition-colors">
+            <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6 md:px-8">
+              
+              {/* Brand */}
+              <a href="#hero" className="flex items-center gap-2 group cursor-pointer">
+                <span className="font-sans text-xs sm:text-sm font-black tracking-widest uppercase text-slate-900 dark:text-white group-hover:text-accent transition-colors">
+                  Sakshi Bhagat
+                </span>
+                <span className="h-1.5 w-1.5 rounded-full bg-accent"></span>
               </a>
 
-              <nav className="hidden md:flex items-center gap-2">
-                {navLinks.map((link) => (
-                  <a key={link.name} href={link.href} className="px-3 py-2 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-sky-400 hover:bg-sky-500/10 rounded-lg transition-all">
-                    {link.name}
+              {/* Navigation Links */}
+              <div className="flex items-center gap-3 sm:gap-6">
+                <nav className="flex items-center gap-3 sm:gap-6">
+                  <a href="#about" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    About
                   </a>
-                ))}
-              </nav>
+                  <a href="#projects" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    Projects
+                  </a>
+                  <a href="#experience" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    Experience
+                  </a>
+                  <a href="#skills" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    Skills
+                  </a>
+                  <a href="#education" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    Education
+                  </a>
+                  <a href="#contact" className="font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    Contact
+                  </a>
+                </nav>
 
-              <div className="flex items-center gap-3">
-                <button onClick={() => setDarkMode(!darkMode)} className="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-white/10 flex items-center justify-center transition-all hover:scale-105">
-                  {darkMode ? <i className="fa-solid fa-sun text-amber-400"></i> : <i className="fa-solid fa-moon text-indigo-600"></i>}
+                {/* Resume Action Pill */}
+                <button
+                  onClick={onOpenResume}
+                  className="hidden sm:inline-flex px-3 py-1.5 rounded-md bg-accent text-white hover:bg-accent-hover text-xs font-semibold uppercase tracking-wider transition-colors shadow-sm"
+                >
+                  Resume
                 </button>
 
-                <button onClick={onOpenResume} className="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 rounded-xl shadow-lg shadow-sky-500/25 transition-all">
-                  <i className="fa-solid fa-file-pdf"></i> Resume
-                </button>
-
-                <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="md:hidden w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 flex items-center justify-center">
-                  <i className={`fa-solid ${mobileMenuOpen ? 'fa-xmark' : 'fa-bars'} text-lg`}></i>
+                {/* Theme Toggle Button */}
+                <button
+                  onClick={() => setDarkMode(!darkMode)}
+                  className="p-1.5 rounded-md border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors"
+                  aria-label="Toggle Theme"
+                >
+                  {darkMode ? (
+                    <svg className="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                  ) : (
+                    <svg className="w-4 h-4 text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                  )}
                 </button>
               </div>
+
             </div>
-
-            {mobileMenuOpen && (
-              <div className="md:hidden bg-white dark:bg-[#131b2e] border-b border-slate-200 dark:border-white/10 px-4 pt-3 pb-6 flex flex-col gap-2">
-                {navLinks.map((link) => (
-                  <a key={link.name} href={link.href} onClick={() => setMobileMenuOpen(false)} className="px-4 py-2.5 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:text-sky-600 dark:hover:text-sky-400 hover:bg-sky-500/10 rounded-lg">
-                    {link.name}
-                  </a>
-                ))}
-                <button onClick={() => { setMobileMenuOpen(false); onOpenResume(); }} className="mt-2 w-full py-3 text-center text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-sky-500 to-indigo-600 rounded-xl">
-                  <i className="fa-solid fa-file-pdf mr-2"></i> View Resume
-                </button>
-              </div>
-            )}
           </header>
         );
       }
 
-      // --- Component 2: Hero ---
+      // --- Component 2: Minimal Centered Hero ---
       function Hero({ onOpenResume }) {
-        const { personalInfo, stats } = portfolioData;
+        const { personalInfo } = portfolioData;
 
         return (
-          <section id="hero" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div className="lg:col-span-7 flex flex-col items-start">
-                  <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-600 dark:text-sky-400 text-xs font-bold mb-6">
-                    <span className="w-2 h-2 rounded-full bg-sky-500 animate-ping"></span>
-                    <span>{personalInfo.status}</span>
-                  </div>
+          <section id="hero" className="relative flex min-h-[65vh] flex-col items-center justify-center px-4 py-16 text-center overflow-hidden">
+            {/* Subtle Dot Grid Background */}
+            <div className="absolute inset-0 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] dark:bg-[radial-gradient(#334155_1px,transparent_1px)] bg-[size:24px_24px] opacity-20 pointer-events-none"></div>
+            
+            {/* Centered Ambient Glow */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-sky-500/10 rounded-full blur-[100px] pointer-events-none"></div>
 
-                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight mb-6">
-                    Building Scalable <span className="gradient-text">Full Stack</span> Web, Mobile & AI Applications
-                  </h1>
+            <div className="relative z-10 max-w-3xl flex flex-col items-center gap-5">
+              <span className="text-xs font-mono font-bold uppercase tracking-widest text-accent">
+                Full Stack Developer & SDE
+              </span>
 
-                  <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mb-8 leading-relaxed font-medium">
-                    Full Stack Developer & Software Engineer with hands-on expertise building quick-commerce platforms, cross-platform mobile apps, and enterprise AI solutions using <strong className="text-sky-600 dark:text-sky-400">Node.js</strong>, <strong className="text-sky-600 dark:text-sky-400">Express.js</strong>, <strong className="text-sky-600 dark:text-sky-400">PostgreSQL</strong>, <strong className="text-sky-600 dark:text-sky-400">React.js</strong>, and <strong className="text-sky-600 dark:text-sky-400">React Native</strong> (with <strong className="text-indigo-600 dark:text-indigo-400">Python</strong> as secondary backend).
-                  </p>
+              <h1 className="font-sans text-4xl sm:text-6xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+                Sakshi Bhagat
+              </h1>
 
-                  <div className="flex flex-wrap items-center gap-4 mb-10 w-full sm:w-auto">
-                    <a href="#projects" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 rounded-xl shadow-xl shadow-sky-500/20 transition-all">
-                      <i className="fa-solid fa-rocket"></i> Explore Projects
-                    </a>
-                    <a href="#contact" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-slate-700 dark:text-slate-200 bg-slate-200/80 dark:bg-slate-800/80 hover:bg-slate-300 dark:hover:bg-slate-700 border border-slate-300 dark:border-white/10 rounded-xl transition-all">
-                      <i className="fa-regular fa-paper-plane"></i> Get In Touch
-                    </a>
-                    <button onClick={onOpenResume} className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-sky-600 dark:text-sky-400 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 rounded-xl transition-all">
-                      <i className="fa-solid fa-eye"></i> View Resume
-                    </button>
-                  </div>
+              <p className="font-sans text-base sm:text-lg text-slate-600 dark:text-slate-400 font-medium max-w-2xl leading-relaxed">
+                Building scalable web and mobile platforms, multi-store quick-commerce architectures, and intelligent AI systems using Node.js, Express, PostgreSQL, React, and React Native.
+              </p>
 
-                  <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-slate-200 dark:border-white/10 w-full text-xs text-slate-600 dark:text-slate-400 font-semibold">
-                    <a href={personalInfo.linkedin} target="_blank" rel="noopener" className="flex items-center gap-2 hover:text-sky-500"><i className="fa-brands fa-linkedin text-base text-sky-500"></i> LinkedIn</a>
-                    <a href={personalInfo.github} target="_blank" rel="noopener" className="flex items-center gap-2 hover:text-sky-500"><i className="fa-brands fa-github text-base text-sky-500"></i> GitHub</a>
-                    <a href={`mailto:${personalInfo.email}`} className="flex items-center gap-2 hover:text-sky-500"><i className="fa-solid fa-envelope text-base text-sky-500"></i> {personalInfo.email}</a>
-                    <a href={`tel:${personalInfo.phone}`} className="flex items-center gap-2 hover:text-sky-500"><i className="fa-solid fa-phone text-base text-sky-500"></i> {personalInfo.phone}</a>
-                  </div>
-                </div>
-
-                <div className="lg:col-span-5 relative">
-                  <div className="glass-card rounded-2xl p-6 shadow-2xl">
-                    <div className="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-4 mb-4">
-                      <div className="flex items-center gap-2">
-                        <span className="w-3 h-3 rounded-full bg-red-500"></span>
-                        <span className="w-3 h-3 rounded-full bg-amber-500"></span>
-                        <span className="w-3 h-3 rounded-full bg-emerald-500"></span>
-                      </div>
-                      <span className="font-mono text-xs text-slate-500 dark:text-slate-400">Sakshi.fullstack.js</span>
-                    </div>
-
-                    <div className="font-mono text-xs sm:text-sm leading-relaxed text-slate-800 dark:text-slate-300">
-                      <p className="text-pink-600 dark:text-pink-400"><span className="text-sky-600 dark:text-sky-400">const</span> developer = &#123;</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">name</span>: <span className="text-emerald-600 dark:text-emerald-400">"Sakshi Bhagat"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">title</span>: <span className="text-emerald-600 dark:text-emerald-400">"Full Stack Dev / SDE"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">primaryBackend</span>: [<span className="text-emerald-600 dark:text-emerald-400">"Node.js", "Express.js", "PostgreSQL"</span>],</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">secondaryBackend</span>: <span className="text-emerald-600 dark:text-emerald-400">"Python (Basic)"</span>,</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">frontend</span>: [<span className="text-emerald-600 dark:text-emerald-400">"React.js", "React Native", "Tailwind"</span>],</p>
-                      <p className="pl-4"><span className="text-indigo-600 dark:text-indigo-400">academicExcellence</span>: <span className="text-amber-600 dark:text-amber-400">"9.05 CGPA"</span></p>
-                      <p className="text-pink-600 dark:text-pink-400">&#125;;</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-slate-200 dark:border-white/10">
-                {stats.map((item, idx) => (
-                  <div key={idx} className="glass-card p-5 rounded-2xl flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-500 dark:text-sky-400 flex items-center justify-center text-xl flex-shrink-0">
-                      <i className={`fa-solid ${item.icon}`}></i>
-                    </div>
-                    <div>
-                      <div className="text-xl font-extrabold text-slate-900 dark:text-white">{item.value}</div>
-                      <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">{item.label}</div>
-                    </div>
-                  </div>
-                ))}
+              {/* Action Buttons */}
+              <div className="flex flex-wrap items-center gap-3.5 mt-2 justify-center font-semibold text-sm">
+                <a
+                  href="#projects"
+                  className="px-6 py-2.5 rounded-lg bg-accent text-white hover:bg-accent-hover transition-colors shadow-sm"
+                >
+                  View Work
+                </a>
+                <a
+                  href="#contact"
+                  className="px-6 py-2.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 hover:border-accent transition-colors"
+                >
+                  Get In Touch
+                </a>
+                <button
+                  onClick={onOpenResume}
+                  className="px-6 py-2.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-accent hover:border-accent transition-colors flex items-center gap-2"
+                >
+                  <i className="fa-solid fa-file-pdf"></i> Resume
+                </button>
               </div>
             </div>
           </section>
         );
       }
 
-      // --- Component 3: About ---
+      // --- Component 3: About Section with Side Details Card ---
       function About() {
         const { personalInfo } = portfolioData;
 
         return (
-          <section id="about" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Professional Profile</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">About Me</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
+          <section id="about" className="py-16 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              {/* Section Header with Horizontal Line */}
+              <div className="flex items-center gap-4">
+                <h2 className="text-lg font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  About Me
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
               </div>
 
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                <div className="lg:col-span-7 glass-card p-8 rounded-2xl">
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">Full Stack Developer Specializing in Node.js, Express, PostgreSQL & React</h3>
-                  <p className="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
-                    I am a <strong className="text-slate-900 dark:text-white">Full Stack Developer & Software Development Engineer</strong> at <strong className="text-slate-900 dark:text-white">Onesmarter Inc.</strong> with hands-on experience building scalable web and mobile platforms. My primary backend stack comprises <strong className="text-sky-600 dark:text-sky-400">Node.js, Express.js, and PostgreSQL</strong>, complemented by basic <strong className="text-indigo-600 dark:text-indigo-400">Python</strong> for secondary backend services.
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {/* Left Narrative Text */}
+                <div className="md:col-span-2 text-slate-700 dark:text-slate-300 font-sans text-sm sm:text-[15px] leading-relaxed flex flex-col gap-4">
+                  <p>
+                    I am a <strong>Full Stack Developer & Software Development Engineer</strong> with hands-on experience building production web platforms, cross-platform mobile apps, and scalable backends at <strong>Onesmarter Inc.</strong> My core backend engineering centers on <strong>Node.js, Express.js, PostgreSQL</strong>, and <strong>Python</strong>, focusing on scalable RESTful microservices, secure authentication, relational schema design, and high-throughput data pipelines.
                   </p>
-                  <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                    On the frontend, I specialize in <strong className="text-sky-600 dark:text-sky-400">React.js, React Native, and Tailwind CSS</strong>. I have built multi-store quick-commerce applications with role-based access control, AI-driven healthcare assistants (<strong className="text-sky-600 dark:text-sky-400">MedLife.AI</strong>), kids interactive apps (<strong className="text-sky-600 dark:text-sky-400">Learning Buddy</strong>), and database AI chatbots (<strong className="text-sky-600 dark:text-sky-400">One AI</strong>).
+                  <p>
+                    On the client side, I craft responsive, intuitive interfaces using <strong>React Native and React.js</strong> with modern Tailwind CSS. I have engineered multi-store quick-commerce solutions with role-based access control (RBAC), AI-powered healthcare assistants (<strong>Medlife.AI</strong>), interactive educational platforms (<strong>Learning Buddy</strong>), and natural language database query chatbots (<strong>One AI</strong>).
                   </p>
                 </div>
 
-                <div className="lg:col-span-5 glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white pb-4 mb-6 border-b border-slate-200 dark:border-white/10">Quick Highlights</h3>
-                  <ul className="space-y-4 text-sm">
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">PRIMARY BACKEND</span>
-                      <span className="font-bold text-slate-800 dark:text-white">Node.js, Express.js, PostgreSQL</span>
-                    </li>
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">SECONDARY BACKEND</span>
-                      <span className="font-bold text-slate-800 dark:text-white">Python (Basic)</span>
-                    </li>
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">FRONTEND & MOBILE</span>
-                      <span className="font-bold text-slate-800 dark:text-white">React.js, React Native, Tailwind</span>
-                    </li>
-                    <li className="flex flex-col gap-1 pb-3 border-b border-slate-200 dark:border-white/5">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">CURRENT POSITION</span>
-                      <span className="font-bold text-slate-800 dark:text-white">Jr. Programmer @ Onesmarter Inc. (Remote USA)</span>
-                    </li>
-                    <li className="flex flex-col gap-1">
-                      <span className="text-xs uppercase font-bold text-slate-500 dark:text-slate-400">LOCATION</span>
-                      <span className="font-bold text-slate-800 dark:text-white">{personalInfo.location}</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </section>
-        );
-      }
-
-      // --- Component 4: Experience ---
-      function Experience() {
-        const { experience } = portfolioData;
-
-        return (
-          <section id="experience" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Career Milestone</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Work Experience</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
-              </div>
-
-              <div className="max-w-4xl mx-auto relative pl-6 sm:pl-10 border-l-2 border-slate-300 dark:border-slate-800 space-y-12">
-                {experience.map((exp) => (
-                  <div key={exp.id} className="relative group">
-                    <div className="absolute -left-[31px] sm:-left-[47px] top-1.5 w-10 h-10 rounded-full bg-white dark:bg-[#131b2e] border-2 border-sky-500 flex items-center justify-center text-sky-500">
-                      <i className="fa-solid fa-briefcase text-sm"></i>
+                {/* Right Details Box (Exact Style) */}
+                <div className="card-custom border rounded-lg p-5 flex flex-col gap-4 font-sans text-xs">
+                  <h3 className="font-bold uppercase tracking-wider text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+                    Details
+                  </h3>
+                  <div className="flex flex-col gap-3.5">
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Specialization:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">Full Stack & Mobile Dev</span>
                     </div>
-
-                    <div className="glass-card p-6 sm:p-8 rounded-2xl">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200 dark:border-white/10">
-                        <div>
-                          <h3 className="text-xl font-bold text-slate-900 dark:text-white">{exp.title}</h3>
-                          <div className="text-sm font-semibold text-sky-600 dark:text-sky-400 flex items-center gap-2 mt-1">
-                            <i className="fa-solid fa-building"></i> {exp.company}
-                          </div>
-                        </div>
-                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-300 text-xs font-mono font-semibold">
-                          {exp.period}
-                        </span>
-                      </div>
-
-                      <ul className="space-y-3 mb-6 text-sm text-slate-700 dark:text-slate-300">
-                        {exp.bullets.map((b, idx) => (
-                          <li key={idx} className="flex items-start gap-3">
-                            <i className="fa-solid fa-circle-check text-sky-500 text-xs mt-1"></i>
-                            <span>{b}</span>
-                          </li>
-                        ))}
-                      </ul>
-
-                      <div className="flex flex-wrap gap-2">
-                        {exp.skills.map((s, idx) => (
-                          <span key={idx} className="px-3 py-1 rounded-full bg-sky-500/10 text-sky-700 dark:text-sky-400 border border-sky-500/20 text-xs font-semibold">
-                            {s}
-                          </span>
-                        ))}
-                      </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Core Stack:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">Node.js, React Native, React</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Languages:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">JavaScript, Python, SQL</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Experience:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">2+ Years</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Education:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">B.E. Computer</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-500 dark:text-slate-400 font-medium">Location:</span>
+                      <span className="text-slate-900 dark:text-white font-semibold">Pune, India</span>
                     </div>
                   </div>
-                ))}
+                </div>
               </div>
+
             </div>
           </section>
         );
       }
 
-      // --- Component 5: Projects ---
+      // --- Component 4: Clean Projects Grid ---
       function Projects({ onOpenProjectModal }) {
         const { projects } = portfolioData;
 
         return (
-          <section id="projects" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-12">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Featured Work</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Full Stack & AI Projects</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
+          <section id="projects" className="py-16 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              {/* Header with line */}
+              <div className="flex items-center gap-4">
+                <h2 className="text-lg font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  Projects
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Projects 2-col or 3-col Grid */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {projects.map((proj) => (
-                  <div key={proj.id} className="glass-card rounded-2xl flex flex-col justify-between overflow-hidden p-6">
-                    <div>
-                      <div className="flex items-center justify-between mb-3">
-                        <span className="px-3 py-1 rounded-full bg-sky-500/10 text-sky-700 dark:text-sky-400 text-[11px] font-bold uppercase">{proj.badge}</span>
-                        <span className="text-xs font-mono text-slate-500 dark:text-slate-400 font-medium">{proj.company}</span>
+                  <div
+                    key={proj.id}
+                    className="card-custom border rounded-lg p-5 flex flex-col justify-between transition-colors shadow-sm"
+                  >
+                    <div className="flex flex-col gap-3.5">
+                      
+                      {/* Top Bar: Title + Badge */}
+                      <div className="flex justify-between items-start gap-2">
+                        <h3 className="text-sm font-bold text-slate-900 dark:text-white tracking-tight leading-snug">
+                          {proj.title}
+                        </h3>
+                        <span className="text-[9px] px-2 py-0.5 rounded font-mono font-bold uppercase bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700 flex-shrink-0">
+                          {proj.badge}
+                        </span>
                       </div>
-                      <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-3">{proj.title}</h3>
-                      <p className="text-slate-700 dark:text-slate-300 text-sm mb-4 leading-relaxed">{proj.description}</p>
-                      {proj.metrics && (
-                        <div className="p-3 rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 text-xs font-bold mb-4">
-                          <i className="fa-solid fa-chart-line mr-2"></i>{proj.metrics}
+
+                      {/* Description */}
+                      <p className="text-[12px] font-sans text-slate-600 dark:text-slate-400 leading-relaxed">
+                        {proj.desc}
+                      </p>
+
+                      {/* Challenge / Highlights Callout */}
+                      <div className="flex flex-col gap-1">
+                        <span className="text-[10px] font-mono font-bold text-accent uppercase">Key Impact:</span>
+                        <p className="text-[11px] font-sans text-slate-800 dark:text-slate-300 leading-relaxed border-l-2 border-accent/40 pl-2">
+                          {proj.challenge}
+                        </p>
+                      </div>
+
+                      {/* Architecture Chain Flow */}
+                      <div className="flex flex-col gap-1">
+                        <span className="text-[10px] font-mono font-bold text-slate-500 dark:text-slate-400 uppercase">Architecture Flow:</span>
+                        <div className="flex flex-wrap items-center gap-1 text-[10px] font-mono bg-slate-50 dark:bg-slate-900/60 p-2 rounded border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400">
+                          {proj.architecture.map((item, idx) => (
+                            <span key={idx} className="flex items-center gap-1">
+                              <span>{item}</span>
+                              {idx < proj.architecture.length - 1 && <span className="text-accent">➔</span>}
+                            </span>
+                          ))}
                         </div>
-                      )}
-                      <div className="flex flex-wrap gap-1.5 mb-4">
+                      </div>
+
+                      {/* Tech Pills */}
+                      <div className="flex flex-wrap gap-1 mt-1">
                         {proj.tech.map((t, idx) => (
-                          <span key={idx} className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-semibold">{t}</span>
+                          <span
+                            key={idx}
+                            className="text-[10px] font-sans px-2 py-0.5 rounded-full border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 font-medium"
+                          >
+                            {t}
+                          </span>
                         ))}
                       </div>
+
                     </div>
-                    <button onClick={() => onOpenProjectModal(proj)} className="w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-sky-700 dark:text-sky-400 hover:text-sky-800 dark:hover:text-white border border-slate-200 dark:border-white/10 text-xs font-bold uppercase">
-                      View Project Details
-                    </button>
+
+                    {/* Bottom Action */}
+                    <div className="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold">
+                      <button
+                        onClick={() => onOpenProjectModal(proj)}
+                        className="text-accent hover:underline flex items-center gap-1 text-xs"
+                      >
+                        <span>View Breakdown</span>
+                        <i className="fa-solid fa-arrow-right text-[10px]"></i>
+                      </button>
+                    </div>
+
                   </div>
                 ))}
               </div>
+
             </div>
           </section>
         );
       }
 
-      // --- Component 6: Skills ---
+      // --- Component 5: Experience Timeline ---
+      function Experience() {
+        const { experience } = portfolioData;
+
+        return (
+          <section id="experience" className="py-16 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              {/* Header with line */}
+              <div className="flex items-center gap-4">
+                <h2 className="text-lg font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  Experience
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+              </div>
+
+              {/* Clean Vertical Timeline */}
+              <div className="flex flex-col gap-8 pl-4 border-l border-slate-200 dark:border-slate-800">
+                {experience.map((exp) => (
+                  <div key={exp.id} className="relative flex flex-col gap-2">
+                    
+                    {/* Small Dot Accent */}
+                    <div className="absolute -left-[21px] top-1.5 h-2.5 w-2.5 rounded-full bg-accent"></div>
+
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                      <div>
+                        <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white tracking-tight">
+                          {exp.role}
+                        </h3>
+                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                          {exp.company} — <span className="opacity-90">{exp.location}</span>
+                        </p>
+                      </div>
+
+                      <span className="text-xs font-mono font-bold text-accent">
+                        {exp.period}
+                      </span>
+                    </div>
+
+                    <ul className="flex flex-col gap-1.5 list-disc pl-4 mt-2 text-slate-700 dark:text-slate-300 font-sans text-xs leading-relaxed">
+                      {exp.highlights.map((item, idx) => (
+                        <li key={idx} className="hover:text-slate-900 dark:hover:text-white transition-colors">
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+
+                  </div>
+                ))}
+              </div>
+
+            </div>
+          </section>
+        );
+      }
+
+      // --- Component 6: Nachiket-style Clean Skills Cards ---
       function Skills() {
         const { skills } = portfolioData;
 
         return (
-          <section id="skills" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Technical Stack</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Skills & Competencies</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
+          <section id="skills" className="py-16 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              {/* Header with line */}
+              <div className="flex items-center gap-4">
+                <h2 className="text-lg font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  Skills & Technologies
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {/* Primary Backend Skills */}
-                <div className="glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
-                    <i className="fa-solid fa-server text-sky-500"></i> Backend Engineering
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                {/* Backend Skills Card */}
+                <div className="card-custom border rounded-lg p-5 flex flex-col gap-3 shadow-sm">
+                  <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-accent border-b border-slate-200 dark:border-slate-800 pb-2">
+                    Backend Engineering & APIs
                   </h3>
-                  <div className="space-y-4">
-                    {skills.backend.map((item, idx) => (
-                      <div key={idx}>
-                        <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
-                          <span>{item.name}</span>
-                          <span className="text-sky-600 dark:text-sky-400 font-mono text-xs">{item.level}%</span>
-                        </div>
-                        <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-                          <div className="h-full bg-gradient-to-r from-sky-500 to-indigo-600 rounded-full" style={{ width: `${item.level}%` }}></div>
-                        </div>
-                      </div>
+                  <div className="flex flex-wrap gap-2 mt-1">
+                    {skills.backend.map((s, idx) => (
+                      <span
+                        key={idx}
+                        className="text-xs font-sans px-3 py-1.5 rounded border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-medium flex items-center gap-2"
+                      >
+                        <i className={s.icon}></i>
+                        <span>{s.name}</span>
+                      </span>
                     ))}
                   </div>
                 </div>
 
                 {/* Frontend & Mobile */}
-                <div className="glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
-                    <i className="fa-solid fa-[#0284c7] fa-mobile-screen-button text-sky-500"></i> Frontend & Mobile
+                <div className="card-custom border rounded-lg p-5 flex flex-col gap-3 shadow-sm">
+                  <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-accent border-b border-slate-200 dark:border-slate-800 pb-2">
+                    Frontend & Mobile
                   </h3>
-                  <div className="space-y-4">
-                    {skills.frameworks.map((item, idx) => (
-                      <div key={idx}>
-                        <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
-                          <span>{item.name}</span>
-                          <span className="text-sky-600 dark:text-sky-400 font-mono text-xs">{item.level}%</span>
+                  <div className="flex flex-wrap gap-2 mt-1">
+                    {skills.frontend.map((s, idx) => (
+                      <span
+                        key={idx}
+                        className="text-xs font-sans px-3 py-1.5 rounded border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-medium flex items-center gap-2"
+                      >
+                        <i className={s.icon}></i>
+                        <span>{s.name}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* AI & Platforms */}
+                <div className="card-custom border rounded-lg p-5 flex flex-col gap-3 shadow-sm">
+                  <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-accent border-b border-slate-200 dark:border-slate-800 pb-2">
+                    AI, Cloud & Tooling
+                  </h3>
+                  <div className="flex flex-wrap gap-2 mt-1">
+                    {skills.toolsAndAI.map((s, idx) => (
+                      <span
+                        key={idx}
+                        className="text-xs font-sans px-3 py-1.5 rounded border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-medium flex items-center gap-2"
+                      >
+                        <i className={s.icon}></i>
+                        <span>{s.name}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Databases */}
+                <div className="card-custom border rounded-lg p-5 flex flex-col gap-3 shadow-sm">
+                  <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-accent border-b border-slate-200 dark:border-slate-800 pb-2">
+                    Databases & Storage
+                  </h3>
+                  <div className="flex flex-wrap gap-2 mt-1">
+                    {skills.databases.map((s, idx) => (
+                      <span
+                        key={idx}
+                        className="text-xs font-sans px-3 py-1.5 rounded border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-medium flex items-center gap-2"
+                      >
+                        <i className={s.icon}></i>
+                        <span>{s.name}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </section>
+        );
+      }
+
+      // --- Component 7: Education & Certifications (Side-by-side like Nachiket) ---
+      function EducationAndCertifications() {
+        const { education, certifications } = portfolioData;
+
+        return (
+          <section id="education" className="py-20 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              <div className="flex items-center gap-4">
+                <h2 className="text-xl font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  Education & Certifications
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 font-sans text-xs">
+                
+                {/* Academic Education Card */}
+                <div className="card-custom border rounded-lg p-6 flex flex-col gap-4 shadow-sm">
+                  <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
+                    <h3 className="text-slate-900 dark:text-white font-bold uppercase tracking-wider text-xs flex items-center gap-2">
+                      <i className="fa-solid fa-graduation-cap text-accent"></i> Academic Education
+                    </h3>
+                    <span className="text-[10px] text-accent font-mono font-semibold uppercase">Degree & Diploma</span>
+                  </div>
+
+                  <div className="flex flex-col gap-6">
+                    {education.map((edu, idx) => (
+                      <div key={idx} className={idx > 0 ? "border-t border-slate-200 dark:border-slate-800 pt-5" : ""}>
+                        <div className="flex justify-between items-start gap-2">
+                          <h4 className="text-slate-900 dark:text-white font-bold text-sm tracking-tight">{edu.title}</h4>
+                          <span className="text-accent font-mono font-semibold text-[11px] px-2 py-0.5 rounded bg-accent/10 border border-accent/20 flex-shrink-0">{edu.period}</span>
                         </div>
-                        <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-                          <div className="h-full bg-gradient-to-r from-sky-500 to-indigo-600 rounded-full" style={{ width: `${item.level}%` }}></div>
+                        <p className="text-slate-600 dark:text-slate-400 text-xs mt-1 flex items-center gap-1.5 font-medium">
+                          <i className="fa-solid fa-building-columns text-[10px] text-slate-400"></i> {edu.inst}
+                        </p>
+                        <div className="mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-[11px] font-semibold">
+                          <i className="fa-solid fa-award text-accent"></i>
+                          <span>{edu.badge}</span>
                         </div>
+                        {edu.highlights && (
+                          <ul className="mt-3 space-y-1.5 text-slate-600 dark:text-slate-400 text-[11px] leading-relaxed">
+                            {edu.highlights.map((h, hIdx) => (
+                              <li key={hIdx} className="flex items-start gap-2">
+                                <span className="text-accent text-xs mt-0.5 font-bold">›</span>
+                                <span>{h}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
                       </div>
                     ))}
                   </div>
                 </div>
 
-                {/* Databases & Languages */}
-                <div className="glass-card p-8 rounded-2xl">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-6 border-b border-slate-200 dark:border-white/10 pb-3 flex items-center gap-2">
-                    <i className="fa-solid fa-database text-sky-500"></i> Databases & Languages
-                  </h3>
-                  <div className="space-y-4">
-                    {skills.programming.map((item, idx) => (
-                      <div key={idx}>
-                        <div className="flex justify-between text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
-                          <span>{item.name}</span>
-                          <span className="text-sky-600 dark:text-sky-400 font-mono text-xs">{item.level}%</span>
+                {/* Certifications Card */}
+                <div className="card-custom border rounded-lg p-6 flex flex-col gap-4 shadow-sm">
+                  <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
+                    <h3 className="text-slate-900 dark:text-white font-bold uppercase tracking-wider text-xs flex items-center gap-2">
+                      <i className="fa-solid fa-certificate text-accent"></i> Certifications & Honors
+                    </h3>
+                    <span className="text-[10px] text-accent font-mono font-semibold uppercase">Verified Credentials</span>
+                  </div>
+
+                  <div className="flex flex-col gap-4">
+                    {certifications.map((c, idx) => (
+                      <div key={idx} className={idx > 0 ? "border-t border-slate-200 dark:border-slate-800 pt-3.5" : ""}>
+                        <div className="flex justify-between items-start gap-2">
+                          <h4 className="text-slate-900 dark:text-white font-bold text-xs">{c.name}</h4>
+                          <span className="text-accent font-mono font-semibold text-[11px] flex-shrink-0">{c.date}</span>
                         </div>
-                        <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-                          <div className="h-full bg-gradient-to-r from-sky-500 to-indigo-600 rounded-full" style={{ width: `${item.level}%` }}></div>
-                        </div>
+                        <p className="text-slate-600 dark:text-slate-400 text-[11px] mt-1">
+                          <strong className="text-slate-700 dark:text-slate-300">{c.issuer}</strong> {c.desc}
+                        </p>
                       </div>
                     ))}
                   </div>
                 </div>
+
               </div>
+
             </div>
           </section>
         );
       }
 
-      // --- Component 7: Certifications ---
-      function Certifications() {
-        const { certifications } = portfolioData;
-
-        return (
-          <section id="certifications" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Verified Credentials</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Certifications & Honors</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {certifications.map((cert, idx) => (
-                  <div key={idx} className="glass-card p-6 rounded-2xl flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xl flex-shrink-0">
-                      <i className={`fa-solid ${cert.icon}`}></i>
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-sky-600 dark:text-sky-400 uppercase">{cert.issuer} ({cert.date})</div>
-                      <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">{cert.title}</h3>
-                      <div className="flex flex-wrap gap-1.5">
-                        {cert.skills.map((s, sIdx) => (
-                          <span key={sIdx} className="px-2.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-300 text-[11px] font-semibold">{s}</span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </section>
-        );
-      }
-
-      // --- Component 8: Education ---
-      function Education() {
-        const { education } = portfolioData;
-
-        return (
-          <section id="education" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Academic Foundation</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Education & Degrees</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {education.map((edu, idx) => (
-                  <div key={idx} className="glass-card p-8 rounded-2xl">
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 text-xs font-bold font-mono">{edu.gradeBadge}</span>
-                    <h3 className="text-xl font-bold text-slate-900 dark:text-white mt-3 mb-1">{edu.degree}</h3>
-                    <div className="text-sm font-semibold text-sky-600 dark:text-sky-400 mb-2">{edu.institution}</div>
-                    <div className="text-xs font-mono text-slate-500 dark:text-slate-400">{edu.period}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </section>
-        );
-      }
-
-      // --- Component 9: Contact ---
+      // --- Component 8: Contact Section ---
       function Contact() {
         const { personalInfo } = portfolioData;
-        const [submitted, setSubmitted] = React.useState(false);
+        const [sent, setSent] = React.useState(false);
 
         return (
-          <section id="contact" className="py-20 relative z-10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <span className="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400 mb-2 block">Connect With Me</span>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Get In Touch</h2>
-                <div className="w-16 h-1 bg-gradient-to-r from-sky-500 to-indigo-600 mx-auto mt-3 rounded-full"></div>
+          <section id="contact" className="py-20 border-t section-border">
+            <div className="mx-auto max-w-5xl px-4 md:px-8 flex flex-col gap-8">
+              
+              <div className="flex items-center gap-4">
+                <h2 className="text-xl font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+                  Contact
+                </h2>
+                <div className="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
               </div>
 
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                <div className="lg:col-span-5 glass-card p-8 rounded-2xl space-y-4">
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">Let's Connect</h3>
-                  <a href={`mailto:${personalInfo.email}`} className="block p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-white/5 hover:border-sky-500/40">
-                    <div className="text-xs font-bold text-slate-500 dark:text-slate-400">EMAIL</div>
-                    <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.email}</div>
-                  </a>
-                  <a href={`tel:${personalInfo.phone}`} className="block p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-white/5 hover:border-sky-500/40">
-                    <div className="text-xs font-bold text-slate-500 dark:text-slate-400">PHONE</div>
-                    <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.phone}</div>
-                  </a>
-                  <a href={personalInfo.linkedin} target="_blank" rel="noopener" className="block p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-white/5 hover:border-sky-500/40">
-                    <div className="text-xs font-bold text-slate-500 dark:text-slate-400">LINKEDIN</div>
-                    <div className="text-sm font-bold text-slate-900 dark:text-white">linkedin.com/in/sakshi-bhagat-a6753a261</div>
-                  </a>
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                
+                {/* Left Column: Let's build together + Clean Icon Only Buttons */}
+                <div className="md:col-span-5 flex flex-col gap-6 font-sans">
+                  <div className="flex flex-col gap-3">
+                    <h3 className="text-lg font-bold text-slate-900 dark:text-white tracking-tight">
+                      Let&#39;s build together
+                    </h3>
+                    <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                      Whether you need a full-stack quick-commerce application, a robust Node.js backend microservice, or an intuitive mobile app, feel free to drop a message or reach out across channels.
+                    </p>
+                  </div>
+
+                  {/* Clean Icon Buttons Row - ONLY Icons, Redirect on Click */}
+                  <div className="flex items-center gap-3 mt-1">
+                    <a
+                      href={personalInfo.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-accent hover:border-accent transition-colors flex items-center justify-center w-11 h-11"
+                      title="GitHub"
+                      aria-label="GitHub Profile"
+                    >
+                      <i className="fa-brands fa-github text-lg"></i>
+                    </a>
+
+                    <a
+                      href={personalInfo.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-accent hover:border-accent transition-colors flex items-center justify-center w-11 h-11"
+                      title="LinkedIn"
+                      aria-label="LinkedIn Profile"
+                    >
+                      <i className="fa-brands fa-linkedin-in text-lg"></i>
+                    </a>
+
+                    <a
+                      href={`mailto:${personalInfo.email}`}
+                      className="p-3 border border-slate-200 dark:border-slate-800 rounded-lg bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-accent hover:border-accent transition-colors flex items-center justify-center w-11 h-11"
+                      title="Email"
+                      aria-label="Email"
+                    >
+                      <i className="fa-solid fa-envelope text-lg"></i>
+                    </a>
+                  </div>
                 </div>
 
-                <div className="lg:col-span-7 glass-card p-8 rounded-2xl">
-                  <form onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }} className="space-y-4">
-                    {submitted && <div className="p-4 bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 rounded-xl text-xs font-bold">Message received! Thank you for reaching out.</div>}
-                    <input type="text" required placeholder="Your Name" className="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-sky-500" />
-                    <input type="email" required placeholder="Your Email" className="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-sky-500" />
-                    <textarea rows="4" required placeholder="Your Message" className="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-sm focus:outline-none focus:border-sky-500"></textarea>
-                    <button type="submit" className="w-full py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-sky-500 to-indigo-600 rounded-xl shadow-lg">Send Message</button>
+                {/* Right Column: Contact Form */}
+                <div className="md:col-span-7 card-custom border rounded-lg p-6 shadow-sm">
+                  <form onSubmit={(e) => { e.preventDefault(); setSent(true); }} className="flex flex-col gap-4 font-sans text-xs">
+                    {sent && (
+                      <div className="p-3 bg-emerald-500/15 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 text-xs font-semibold rounded-md">
+                        Thank you! Your message has been sent successfully.
+                      </div>
+                    )}
+                    <div className="flex flex-col gap-1.5">
+                      <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Name</label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="Enter your name"
+                        className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-accent outline-none text-xs"
+                      />
+                    </div>
+                    <div className="flex flex-col gap-1.5">
+                      <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Email</label>
+                      <input
+                        type="email"
+                        required
+                        placeholder="Enter your email address"
+                        className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-accent outline-none text-xs"
+                      />
+                    </div>
+                    <div className="flex flex-col gap-1.5">
+                      <label className="text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Message</label>
+                      <textarea
+                        required
+                        rows="4"
+                        placeholder="Enter your message details"
+                        className="p-3 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-900 dark:text-white placeholder-slate-400 focus:border-accent outline-none text-xs resize-none"
+                      ></textarea>
+                    </div>
+                    <button
+                      type="submit"
+                      className="w-full mt-2 py-3 rounded-lg bg-accent text-white font-bold hover:bg-accent-hover transition-colors text-xs uppercase tracking-wider shadow-sm"
+                    >
+                      Send Message
+                    </button>
                   </form>
                 </div>
+
               </div>
+
             </div>
           </section>
         );
       }
 
-      // --- Component 10: Complete Printable Resume Modal ---
+      // --- Component 9: Printable Resume Modal ---
       function ResumeModal({ isOpen, onClose }) {
         if (!isOpen) return null;
-        const { personalInfo, experience, projects, skills, education, certifications, achievements } = portfolioData;
+        const { personalInfo, experience, projects, skills, education, certifications } = portfolioData;
 
         return (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md overflow-y-auto">
-            <div className="w-full max-w-4xl bg-slate-900 text-white border border-white/10 rounded-2xl overflow-hidden my-6 max-h-[92vh] flex flex-col shadow-2xl">
+            <div className="w-full max-w-4xl bg-slate-900 text-white border border-slate-800 rounded-xl overflow-hidden my-6 max-h-[92vh] flex flex-col shadow-2xl">
               
-              {/* Modal Header */}
-              <div className="p-4 sm:p-5 border-b border-white/10 flex items-center justify-between bg-slate-900 text-white">
-                <span className="font-bold text-sm sm:text-base flex items-center gap-2">
-                  <i className="fa-solid fa-file-pdf text-sky-400"></i> Resume Preview - Sakshi Bhagat
+              {/* Modal Top Bar */}
+              <div className="p-4 border-b border-slate-800 flex items-center justify-between bg-slate-900 text-white">
+                <span className="font-bold text-xs uppercase tracking-wider flex items-center gap-2">
+                  <i className="fa-solid fa-file-pdf text-accent"></i> Resume Preview — Sakshi Bhagat
                 </span>
                 <div className="flex items-center gap-3">
-                  <button onClick={() => window.print()} className="px-3.5 py-1.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold flex items-center gap-1.5 transition-colors">
+                  <button onClick={() => window.print()} className="px-3 py-1.5 rounded-md bg-accent hover:bg-accent-hover text-white text-xs font-semibold flex items-center gap-1.5">
                     <i className="fa-solid fa-print"></i> Print / Save PDF
                   </button>
-                  <button onClick={onClose} className="w-8 h-8 rounded-full bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center text-lg font-bold">
+                  <button onClick={onClose} className="w-7 h-7 rounded-md bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center text-sm font-bold">
                     &times;
                   </button>
                 </div>
               </div>
 
-              {/* Scrollable Printable Resume Sheet */}
-              <div className="p-6 sm:p-10 overflow-y-auto max-h-[80vh] bg-white text-slate-900 font-sans text-xs leading-relaxed" id="printable-resume-area">
+              {/* Printable Body */}
+              <div className="p-6 sm:p-10 overflow-y-auto max-h-[82vh] bg-white text-slate-900 font-sans text-xs leading-relaxed" id="printable-resume-area">
                 
-                {/* Header */}
                 <div className="text-center pb-3 border-b-2 border-slate-900 mb-4">
-                  <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">{personalInfo.name.toUpperCase()}</h1>
-                  <div className="text-xs font-bold text-sky-700 uppercase tracking-widest my-1">FULL STACK DEVELOPER / SOFTWARE DEVELOPMENT ENGINEER</div>
-                  <div className="text-[11px] text-slate-600 flex flex-wrap justify-center gap-2">
+                  <h1 className="text-2xl font-black text-slate-900 tracking-tight">{personalInfo.name.toUpperCase()}</h1>
+                  <div className="text-xs font-bold text-sky-700 uppercase tracking-widest my-1">{personalInfo.role}</div>
+                  <div className="text-[11px] text-slate-600 flex flex-wrap justify-center gap-2 font-medium">
                     <span>{personalInfo.email}</span> | 
                     <span>{personalInfo.phone}</span> | 
                     <span>{personalInfo.location}</span> | 
@@ -884,82 +941,72 @@
                   </div>
                 </div>
 
-                {/* Summary */}
                 <div className="mb-4">
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Summary</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Summary</h2>
                   <p className="text-slate-700">{personalInfo.summary}</p>
                 </div>
 
-                {/* Experience */}
                 <div className="mb-4">
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Work Experience</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Work Experience</h2>
                   {experience.map(e => (
                     <div key={e.id} className="mb-3">
                       <div className="flex justify-between font-bold text-slate-900">
-                        <span>{e.title} - {e.company}</span>
+                        <span>{e.role} — {e.company}</span>
                         <span>{e.period}</span>
                       </div>
                       <div className="italic text-[11px] text-slate-600 mb-1">{e.location}</div>
                       <ul className="list-disc pl-4 space-y-0.5 text-slate-700">
-                        {e.bullets.map((b, idx) => <li key={idx}>{b}</li>)}
+                        {e.highlights.map((h, idx) => <li key={idx}>{h}</li>)}
                       </ul>
                     </div>
                   ))}
                 </div>
 
-                {/* Industry & Academic Projects */}
                 <div className="mb-4">
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Projects & Applications</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Projects & Systems</h2>
                   {projects.map(p => (
-                    <div key={p.id} className="mb-2">
+                    <div key={p.id} className="mb-2.5">
                       <div className="flex justify-between font-bold text-slate-900">
-                        <span>{p.title} ({p.company})</span>
-                        <span className="text-emerald-700 font-semibold">{p.metrics}</span>
+                        <span>{p.title}</span>
+                        <span className="text-sky-700 font-mono text-[10px]">{p.badge}</span>
                       </div>
-                      <p className="text-slate-700">{p.description}</p>
+                      <p className="text-slate-700 mb-0.5">{p.desc}</p>
+                      <p className="text-slate-600 text-[11px]"><strong>Tech:</strong> {p.tech.join(', ')}</p>
                     </div>
                   ))}
                 </div>
 
-                {/* Technical Skills */}
                 <div className="mb-4">
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Technical Skills</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Technical Skills</h2>
                   <div className="space-y-0.5 text-slate-700">
-                    <p><strong>Primary Backend:</strong> Node.js, Express.js, PostgreSQL, RESTful APIs</p>
-                    <p><strong>Secondary Backend:</strong> Python (Basic), Django REST Framework</p>
-                    <p><strong>Frontend & Mobile:</strong> React.js, React Native, Tailwind CSS, JavaScript (ES6+), ChakraUI</p>
-                    <p><strong>Tools & Platforms:</strong> GitHub, Postman, Vercel, Figma, Expo, Ollama, OpenAI APIs</p>
+                    <p><strong>Backend Development:</strong> Node.js, Express.js, PostgreSQL, Python, RESTful APIs, Django REST</p>
+                    <p><strong>Frontend & Mobile:</strong> React Native, React.js, Tailwind CSS, JavaScript (ES6+), HTML5/CSS3</p>
                     <p><strong>Databases:</strong> PostgreSQL, MySQL, MSSQL Server</p>
-                    <p><strong>Soft Skills:</strong> Problem-Solving, Ownership, Quick Learning, Team Collaboration</p>
+                    <p><strong>Tools & AI:</strong> LangChain, Ollama, OpenAI APIs, Git/GitHub, Postman, Expo, Vercel</p>
                   </div>
                 </div>
 
-                {/* Education */}
                 <div className="mb-4">
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Education</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-2">Education</h2>
                   {education.map((e, idx) => (
                     <div key={idx} className="mb-2 flex justify-between">
                       <div>
-                        <strong className="text-slate-900">{e.degree}</strong>
-                        <div className="text-slate-600">{e.institution}</div>
+                        <strong className="text-slate-900">{e.title}</strong>
+                        <div className="text-slate-600">{e.inst}</div>
                       </div>
                       <div className="text-right">
-                        <span className="font-bold text-emerald-800">{e.grade}</span>
+                        <span className="font-bold text-sky-800">{e.score}</span>
                         <div className="text-slate-500">{e.period}</div>
                       </div>
                     </div>
                   ))}
                 </div>
 
-                {/* Certifications & Achievements */}
                 <div>
-                  <h2 className="text-xs font-extrabold text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Certifications & Achievements</h2>
+                  <h2 className="text-xs font-black text-slate-900 uppercase border-b border-slate-300 pb-1 mb-1.5">Certifications</h2>
                   <ul className="list-disc pl-4 space-y-0.5 text-slate-700">
                     {certifications.map((c, idx) => (
-                      <li key={idx}><strong>{c.title}</strong> - {c.issuer} ({c.date})</li>
-                    ))}
-                    {achievements.map((a, idx) => (
-                      <li key={idx}><strong>{a.title}</strong> ({a.period}): {a.description}</li>
+                      <li key={idx}><strong>{c.name}</strong> — {c.issuer} ({c.date})</li>
                     ))}
                   </ul>
                 </div>
@@ -970,21 +1017,50 @@
         );
       }
 
-      // --- Component 11: Project Breakdown Modal ---
+      // --- Component 10: Project Modal ---
       function ProjectModal({ project, onClose }) {
         if (!project) return null;
 
         return (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
-            <div className="w-full max-w-xl bg-[#131b2e] dark:bg-[#131b2e] border border-white/10 rounded-2xl overflow-hidden p-6 text-slate-200 shadow-2xl">
-              <div className="flex justify-between items-center border-b border-white/10 pb-3 mb-4">
-                <h3 className="text-lg font-bold text-white">{project.title}</h3>
-                <button onClick={onClose} className="text-white text-xl font-bold">&times;</button>
+            <div className="w-full max-w-lg bg-slate-900 border border-slate-800 rounded-xl overflow-hidden p-6 text-slate-200 shadow-2xl">
+              <div className="flex justify-between items-start border-b border-slate-800 pb-3 mb-4">
+                <div>
+                  <span className="text-[10px] font-mono font-bold uppercase text-accent tracking-widest">{project.badge}</span>
+                  <h3 className="text-base font-bold text-white mt-0.5">{project.title}</h3>
+                </div>
+                <button onClick={onClose} className="text-slate-400 hover:text-white text-lg font-bold">&times;</button>
               </div>
-              <p className="text-sm mb-4 text-slate-300">{project.description}</p>
-              {project.metrics && <div className="p-3 bg-emerald-500/10 text-emerald-400 rounded-xl text-xs font-bold mb-4">{project.metrics}</div>}
-              <h4 className="text-xs uppercase font-bold text-slate-400 mb-2">Key Highlights</h4>
-              <ul className="space-y-1.5 text-xs mb-4">{project.highlights.map((h, idx) => <li key={idx}><i className="fa-solid fa-check text-sky-400 mr-2"></i>{h}</li>)}</ul>
+
+              <div className="flex flex-col gap-4 text-xs">
+                <div>
+                  <span className="font-mono uppercase font-bold text-slate-400 text-[10px] block mb-1">Overview</span>
+                  <p className="text-slate-300 leading-relaxed">{project.desc}</p>
+                </div>
+
+                <div>
+                  <span className="font-mono uppercase font-bold text-slate-400 text-[10px] block mb-1">Architecture Pipeline</span>
+                  <div className="flex flex-wrap items-center gap-1 text-[11px] font-mono bg-slate-950 p-2.5 rounded border border-slate-800 text-slate-300">
+                    {project.architecture.map((item, idx) => (
+                      <span key={idx} className="flex items-center gap-1">
+                        <span>{item}</span>
+                        {idx < project.architecture.length - 1 && <span className="text-accent">➔</span>}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <span className="font-mono uppercase font-bold text-slate-400 text-[10px] block mb-1">Technologies</span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {project.tech.map((t, idx) => (
+                      <span key={idx} className="px-2 py-0.5 rounded border border-slate-800 bg-slate-800 text-slate-300 text-[10px] font-medium">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         );
@@ -1005,21 +1081,30 @@
         }, [darkMode]);
 
         return (
-          <div className="min-h-screen">
-            <Navbar darkMode={darkMode} setDarkMode={setDarkMode} onOpenResume={() => setResumeOpen(true)} />
-            <main>
-              <Hero onOpenResume={() => setResumeOpen(true)} />
-              <About />
-              <Experience />
-              <Projects onOpenProjectModal={(p) => setSelectedProject(p)} />
-              <Skills />
-              <Certifications />
-              <Education />
-              <Contact />
-            </main>
-            <footer className="py-6 border-t border-slate-200 dark:border-white/10 text-center text-xs text-slate-600 dark:text-slate-400 font-semibold">
-              &copy; {new Date().getFullYear()} Sakshi Bhagat. All rights reserved.
+          <div className="min-h-screen flex flex-col justify-between">
+            <div>
+              <Navbar darkMode={darkMode} setDarkMode={setDarkMode} onOpenResume={() => setResumeOpen(true)} />
+              <main>
+                <Hero onOpenResume={() => setResumeOpen(true)} />
+                <About />
+                <Projects onOpenProjectModal={(p) => setSelectedProject(p)} />
+                <Experience />
+                <Skills />
+                <EducationAndCertifications />
+                <Contact />
+              </main>
+            </div>
+
+            {/* Clean Minimal Footer */}
+            <footer className="py-8 border-t section-border text-center text-xs text-slate-500 font-sans">
+              <div className="mx-auto max-w-5xl px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <span>&copy; {new Date().getFullYear()} Sakshi Bhagat. All rights reserved.</span>
+                <div className="flex items-center gap-4 text-[11px]">
+                  <a href="#hero" className="hover:text-accent">Back to Top ↑</a>
+                </div>
+              </div>
             </footer>
+
             <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
             <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
           </div>
